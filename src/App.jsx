@@ -1,11 +1,13 @@
 import { useRef, useState } from 'react'
 import { Flashcards } from './components/Flashcards'
+import { Quiz } from './components/Quiz'
 import {
   BookIcon,
   CardsIcon,
   ChartIcon,
   DownloadIcon,
   MoonIcon,
+  QuizIcon,
   SunIcon,
   UploadIcon,
 } from './components/Icons'
@@ -18,6 +20,7 @@ import { downloadJson } from './lib/utils'
 const TABS = [
   { id: 'words', label: 'Слова', icon: BookIcon },
   { id: 'cards', label: 'Карточки', icon: CardsIcon },
+  { id: 'quiz', label: 'Тест', icon: QuizIcon },
   { id: 'stats', label: 'Статистика', icon: ChartIcon },
 ]
 
@@ -135,7 +138,7 @@ export default function App() {
           <MiniStat label="Повторить" value={vocab.stats.due} />
         </div>
 
-        <nav className="mb-6 grid grid-cols-3 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
+        <nav className="mb-6 grid grid-cols-4 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
           {TABS.map((item) => {
             const Icon = item.icon
             const active = tab === item.id
@@ -174,6 +177,15 @@ export default function App() {
 
         {tab === 'cards' ? (
           <Flashcards
+            words={vocab.words}
+            settings={vocab.settings}
+            onReview={vocab.review}
+            onChangeDirection={(cardDirection) => vocab.updateSettings({ cardDirection })}
+          />
+        ) : null}
+
+        {tab === 'quiz' ? (
+          <Quiz
             words={vocab.words}
             settings={vocab.settings}
             onReview={vocab.review}

@@ -1,11 +1,16 @@
 import { useMemo, useState } from 'react'
 import { formatDate } from '../lib/utils'
 import { isDue, isLearned } from '../lib/srs'
-import { PencilIcon, PlusIcon, SearchIcon, TrashIcon } from './Icons'
+import { PencilIcon, PlusIcon, SearchIcon, TrashIcon, VolumeIcon } from './Icons'
+import { useSpeech } from '../hooks/useSpeech'
 
 export function WordList({ words, onAdd, onEdit, onDelete }) {
   const [query, setQuery] = useState('')
   const [activeTag, setActiveTag] = useState('')
+
+  const { speak, isSupported } = useSpeech();
+
+
 
   const tags = useMemo(
     () => [...new Set(words.flatMap((word) => word.tags))].sort((a, b) => a.localeCompare(b, 'ru')),
@@ -25,6 +30,7 @@ export function WordList({ words, onAdd, onEdit, onDelete }) {
       return matchesQuery && matchesTag
     })
   }, [words, query, activeTag])
+  
 
   return (
     <section className="space-y-5">
@@ -126,6 +132,14 @@ export function WordList({ words, onAdd, onEdit, onDelete }) {
                     aria-label="Удалить"
                   >
                     <TrashIcon />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={(e) => {e.stopPropagation(); speak(word.term)}}
+                    className="rounded-xl p-2 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40"
+                    aria-label="Озвучить"
+                  >
+                    <VolumeIcon />
                   </button>
                 </div>
               </div>

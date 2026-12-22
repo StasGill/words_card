@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { compareForReview, isDue } from '../lib/srs'
-import { FlipIcon } from './Icons'
+import { FlipIcon, VolumeIcon } from './Icons'
+import { useSpeech } from '../hooks/useSpeech'
 
 export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const queue = useMemo(() => [...words].sort(compareForReview), [words])
@@ -8,6 +9,9 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const [index, setIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [onlyDue, setOnlyDue] = useState(true)
+  const { speak, isSupported } = useSpeech();
+
+
 
   const visibleQueue = onlyDue ? queue.filter((word) => isDue(word)) : queue
   const card = visibleQueue[index] ?? null
@@ -95,8 +99,19 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
         className="group w-full text-left"
       >
         <div className="relative min-h-[280px] rounded-[2rem] border border-slate-200 bg-gradient-to-br from-white to-indigo-50 p-8 shadow-xl shadow-indigo-500/10 transition duration-300 hover:-translate-y-0.5 dark:border-slate-700 dark:from-slate-900 dark:to-indigo-950/40">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-400 flex justify-between items-center">
             {flipped ? 'Ответ' : 'Нажмите, чтобы перевернуть'}
+            <button
+                    type="button"
+                    onClick={(event) => {
+                      event.stopPropagation()
+                      speak(card.term)
+                    }}
+                    className="rounded-xl p-2 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40"
+                    aria-label="Озвучить"
+                  >
+                    <VolumeIcon />
+                  </button>
           </p>
           <div className="mt-8 text-center">
             <p className="text-3xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-4xl">
