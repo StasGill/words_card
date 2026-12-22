@@ -1,15 +1,16 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { compareForReview, isDue } from '../lib/srs'
 import { FlipIcon, VolumeIcon } from './Icons'
 import { useSpeech } from '../hooks/useSpeech'
 
-export function Quiz({ words, settings, onReview, onChangeDirection }) {
+export function Quiz({ words, settings, onReview, onChangeDirection, onComplete }) {
   const [onlyDue, setOnlyDue] = useState(true)
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState(null)
   const [score, setScore] = useState({ correct: 0, total: 0 })
   const [finished, setFinished] = useState(false)
   const [sessionKey, setSessionKey] = useState(0)
+  const audioContextRef = useRef(null)
   const frontIsTerm = settings.cardDirection === 'term-to-translation'
   const [items, setItems] = useState(() =>
     buildSession(words, true, settings.cardDirection === 'term-to-translation'),
@@ -40,6 +41,24 @@ export function Quiz({ words, settings, onReview, onChangeDirection }) {
   function handleSelect(choice) {
     if (selected !== null || !item) return
     const known = choice === item.answer
+    if (known && typeof window.AudioContext === 'function') {
+      const audioContext = audioContextRef.current ?? new window.AudioContext()
+      audioContextRef.current = audioContext
+
+      const now = audioContext.currentTime
+      const oscillator = audioContext.createOscillator()
+      const gain = audioContext.createGain()
+      oscillator.type = 'sine'
+      oscillator.frequency.setValueAtTime(660, now)
+      oscillator.frequency.setValueAtTime(880, now + 0.09)
+      gain.gain.setValueAtTime(0.0001, now)
+      gain.gain.exponentialRampToValueAtTime(0.12, now + 0.015)
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22)
+      oscillator.connect(gain)
+      gain.connect(audioContext.destination)
+      oscillator.start(now)
+      oscillator.stop(now + 0.23)
+    }
     setSelected(choice)
     setScore((prev) => ({
       correct: prev.correct + (known ? 1 : 0),
@@ -51,6 +70,7 @@ export function Quiz({ words, settings, onReview, onChangeDirection }) {
   function handleNext() {
     if (index + 1 >= items.length) {
       setFinished(true)
+      onComplete()
       return
     }
     setIndex((value) => value + 1)
@@ -108,7 +128,7 @@ export function Quiz({ words, settings, onReview, onChangeDirection }) {
   }
 
   return (
-    <section className="mx-auto w-full max-w-xl space-y-5">
+    <section className="w-full space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-slate-500 dark:text-slate-400">
           {onlyDue ? `К повторению сегодня: ${dueCount}` : `Всего вопросов: ${items.length}`}

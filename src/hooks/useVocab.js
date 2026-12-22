@@ -63,13 +63,22 @@ export function useVocab() {
     }))
   }, [])
 
+  const completeQuiz = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      completedQuizzes: prev.completedQuizzes + 1,
+    }))
+  }, [])
+
   const importData = useCallback((raw) => {
     const parsed = parseImportPayload(raw)
     setState((prev) => ({
+      ...prev,
       words: parsed.words,
       settings: parsed.settings
         ? { ...prev.settings, ...parsed.settings }
         : prev.settings,
+      completedQuizzes: parsed.completedQuizzes ?? prev.completedQuizzes,
     }))
     return parsed.words.length
   }, [])
@@ -80,8 +89,8 @@ export function useVocab() {
     const total = state.words.length
     const due = getDueWords(state.words).length
     const learned = state.words.filter(isLearned).length
-    return { total, due, learned }
-  }, [state.words])
+    return { total, due, learned, completedQuizzes: state.completedQuizzes }
+  }, [state.words, state.completedQuizzes])
 
   return {
     words: state.words,
@@ -92,6 +101,7 @@ export function useVocab() {
     updateWord,
     deleteWord,
     review,
+    completeQuiz,
     importData,
     exportData,
   }

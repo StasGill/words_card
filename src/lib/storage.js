@@ -8,6 +8,7 @@ export const DEFAULT_SETTINGS = {
 export const DEFAULT_STATE = {
   words: [],
   settings: { ...DEFAULT_SETTINGS },
+  completedQuizzes: 0,
 }
 
 function isObject(value) {
@@ -74,7 +75,12 @@ export function loadState() {
       settings.cardDirection = DEFAULT_SETTINGS.cardDirection
     }
 
-    return { words, settings }
+    const completedQuizzes =
+      Number.isSafeInteger(parsed?.completedQuizzes) && parsed.completedQuizzes >= 0
+        ? parsed.completedQuizzes
+        : 0
+
+    return { words, settings, completedQuizzes }
   } catch {
     return { ...DEFAULT_STATE, settings: { ...DEFAULT_SETTINGS } }
   }
@@ -87,6 +93,7 @@ export function saveState(state) {
       ...DEFAULT_SETTINGS,
       ...(state.settings ?? {}),
     },
+    completedQuizzes: state.completedQuizzes ?? 0,
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
 }
@@ -104,6 +111,10 @@ export function parseImportPayload(raw) {
         ...parsed.settings,
       }
     : null
+  const completedQuizzes =
+    Number.isSafeInteger(parsed.completedQuizzes) && parsed.completedQuizzes >= 0
+      ? parsed.completedQuizzes
+      : null
 
-  return { words, settings }
+  return { words, settings, completedQuizzes }
 }

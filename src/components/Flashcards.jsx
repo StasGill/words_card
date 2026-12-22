@@ -64,7 +64,7 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const back = frontIsTerm ? card.translation : card.term
 
   return (
-    <section className="mx-auto w-full max-w-xl space-y-5">
+    <section className="w-full space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-slate-500 dark:text-slate-400">
           {onlyDue ? `К повторению сегодня: ${dueCount}` : `Всего карточек: ${remaining}`}

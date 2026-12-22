@@ -21,10 +21,11 @@ export function Stats({ words, stats }) {
 
   return (
     <section className="space-y-6">
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <StatCard label="Всего слов" value={stats.total} hint="в словаре" />
         <StatCard label="Изучено" value={stats.learned} hint="интервал 6+ дней" accent="emerald" />
         <StatCard label="Нужно повторить" value={stats.due} hint="сегодня и просроченные" accent="amber" />
+        <StatCard label="Тестов пройдено" value={stats.completedQuizzes} hint="всего" />
       </div>
 
       <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">

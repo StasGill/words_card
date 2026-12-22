@@ -180,6 +180,7 @@ export default function App() {
             words={vocab.words}
             settings={vocab.settings}
             onReview={vocab.review}
+            onComplete={vocab.completeQuiz}
             onChangeDirection={(cardDirection) => vocab.updateSettings({ cardDirection })}
           />
         ) : null}
