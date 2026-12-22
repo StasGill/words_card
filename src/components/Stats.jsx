@@ -23,7 +23,7 @@ export function Stats({ words, stats }) {
     <section className="space-y-6">
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <StatCard label="Всего слов" value={stats.total} hint="в словаре" />
-        <StatCard label="Изучено" value={stats.learned} hint="интервал 6+ дней" accent="emerald" />
+        <StatCard label="Изучено" value={stats.learned} hint="есть успешный ответ" accent="emerald" />
         <StatCard label="Нужно повторить" value={stats.due} hint="сегодня и просроченные" accent="amber" />
         <StatCard label="Тестов пройдено" value={stats.completedQuizzes} hint="всего" />
       </div>
@@ -70,7 +70,7 @@ export function Stats({ words, stats }) {
 
       {words.length > 0 ? (
         <p className="text-xs text-slate-400">
-          Изученными считаются слова с двумя успешными повторениями или интервалом от 6 дней.
+          Изученными считаются слова хотя бы с одним успешным ответом.
         </p>
       ) : null}
     </section>

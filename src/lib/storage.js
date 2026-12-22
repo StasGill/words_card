@@ -1,18 +1,60 @@
+import { getLocalDateKey } from './utils'
+
 const STORAGE_KEY = 'vocabApp'
 
 export const DEFAULT_SETTINGS = {
   theme: 'dark',
   cardDirection: 'term-to-translation',
+  quizDailyGoal: 3,
 }
 
 export const DEFAULT_STATE = {
   words: [],
   settings: { ...DEFAULT_SETTINGS },
   completedQuizzes: 0,
+  dailyQuizProgress: null,
 }
 
 function isObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
+}
+
+function normalizeDailyQuizProgress(progress) {
+  const today = getLocalDateKey()
+  if (
+    !isObject(progress) ||
+    progress.date !== today ||
+    !Number.isSafeInteger(progress.count) ||
+    progress.count < 0
+  ) {
+    return { date: today, count: 0 }
+  }
+  return progress
+}
+
+function normalizeSettings(settings) {
+  const normalized = {
+    ...DEFAULT_SETTINGS,
+    ...(isObject(settings) ? settings : {}),
+  }
+
+  if (normalized.theme !== 'light' && normalized.theme !== 'dark') {
+    normalized.theme = DEFAULT_SETTINGS.theme
+  }
+  if (
+    normalized.cardDirection !== 'term-to-translation' &&
+    normalized.cardDirection !== 'translation-to-term'
+  ) {
+    normalized.cardDirection = DEFAULT_SETTINGS.cardDirection
+  }
+
+  const quizDailyGoal = Number(normalized.quizDailyGoal)
+  normalized.quizDailyGoal =
+    Number.isSafeInteger(quizDailyGoal) && quizDailyGoal >= 1 && quizDailyGoal <= 100
+      ? quizDailyGoal
+      : DEFAULT_SETTINGS.quizDailyGoal
+
+  return normalized
 }
 
 function normalizeWord(word) {
@@ -54,35 +96,37 @@ function normalizeWord(word) {
 export function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    if (!raw) return { ...DEFAULT_STATE, settings: { ...DEFAULT_SETTINGS } }
+    if (!raw) {
+      return {
+        ...DEFAULT_STATE,
+        settings: { ...DEFAULT_SETTINGS },
+        dailyQuizProgress: normalizeDailyQuizProgress(null),
+      }
+    }
 
     const parsed = JSON.parse(raw)
     const words = Array.isArray(parsed?.words)
       ? parsed.words.map(normalizeWord).filter(Boolean)
       : []
-    const settings = {
-      ...DEFAULT_SETTINGS,
-      ...(isObject(parsed?.settings) ? parsed.settings : {}),
-    }
-
-    if (settings.theme !== 'light' && settings.theme !== 'dark') {
-      settings.theme = DEFAULT_SETTINGS.theme
-    }
-    if (
-      settings.cardDirection !== 'term-to-translation' &&
-      settings.cardDirection !== 'translation-to-term'
-    ) {
-      settings.cardDirection = DEFAULT_SETTINGS.cardDirection
-    }
+    const settings = normalizeSettings(parsed?.settings)
 
     const completedQuizzes =
       Number.isSafeInteger(parsed?.completedQuizzes) && parsed.completedQuizzes >= 0
         ? parsed.completedQuizzes
         : 0
 
-    return { words, settings, completedQuizzes }
+    return {
+      words,
+      settings,
+      completedQuizzes,
+      dailyQuizProgress: normalizeDailyQuizProgress(parsed?.dailyQuizProgress),
+    }
   } catch {
-    return { ...DEFAULT_STATE, settings: { ...DEFAULT_SETTINGS } }
+    return {
+      ...DEFAULT_STATE,
+      settings: { ...DEFAULT_SETTINGS },
+      dailyQuizProgress: normalizeDailyQuizProgress(null),
+    }
   }
 }
 
@@ -94,6 +138,7 @@ export function saveState(state) {
       ...(state.settings ?? {}),
     },
     completedQuizzes: state.completedQuizzes ?? 0,
+    dailyQuizProgress: normalizeDailyQuizProgress(state.dailyQuizProgress),
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
 }
@@ -105,16 +150,15 @@ export function parseImportPayload(raw) {
   }
 
   const words = parsed.words.map(normalizeWord).filter(Boolean)
-  const settings = isObject(parsed.settings)
-    ? {
-        ...DEFAULT_SETTINGS,
-        ...parsed.settings,
-      }
-    : null
+  const settings = isObject(parsed.settings) ? normalizeSettings(parsed.settings) : null
   const completedQuizzes =
     Number.isSafeInteger(parsed.completedQuizzes) && parsed.completedQuizzes >= 0
       ? parsed.completedQuizzes
       : null
+  const dailyQuizProgress =
+    parsed.dailyQuizProgress === undefined
+      ? null
+      : normalizeDailyQuizProgress(parsed.dailyQuizProgress)
 
-  return { words, settings, completedQuizzes }
+  return { words, settings, completedQuizzes, dailyQuizProgress }
 }

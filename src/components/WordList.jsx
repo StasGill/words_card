@@ -57,7 +57,11 @@ export function WordList({ words, onAdd, onEdit, onDelete }) {
       </div>
 
       {tags.length > 0 ? (
-        <div className="flex flex-wrap gap-2">
+        <div
+          className="flex w-full flex-nowrap gap-2 overflow-x-auto pb-1 pt-2.5"
+          role="group"
+          aria-label="Фильтр по тегам"
+        >
           <TagChip active={!activeTag} onClick={() => setActiveTag('')}>
             Все
           </TagChip>
@@ -116,7 +120,18 @@ export function WordList({ words, onAdd, onEdit, onDelete }) {
                     </span>
                   </div>
                 </div>
-                <div className="flex shrink-0 gap-1">
+                <div className="flex shrink-0 flex-col gap-1">
+                  <button
+                    type="button"
+                    onClick={(event) => {
+                      event.stopPropagation()
+                      speak(word.term)
+                    }}
+                    className="rounded-xl p-2 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40"
+                    aria-label="Озвучить"
+                  >
+                    <VolumeIcon />
+                  </button>
                   <button
                     type="button"
                     onClick={() => onEdit(word)}
@@ -133,14 +148,6 @@ export function WordList({ words, onAdd, onEdit, onDelete }) {
                   >
                     <TrashIcon />
                   </button>
-                  <button
-                    type="button"
-                    onClick={(e) => {e.stopPropagation(); speak(word.term)}}
-                    className="rounded-xl p-2 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40"
-                    aria-label="Озвучить"
-                  >
-                    <VolumeIcon />
-                  </button>
                 </div>
               </div>
             </li>
@@ -156,7 +163,7 @@ function TagChip({ active, children, onClick }) {
     <button
       type="button"
       onClick={onClick}
-      className={`rounded-full px-3 py-1 text-xs font-medium transition ${
+      className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium transition ${
         active
           ? 'bg-indigo-600 text-white shadow-sm'
           : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700'

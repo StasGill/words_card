@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { compareForReview, isDue } from '../lib/srs'
 import { FlipIcon, VolumeIcon } from './Icons'
 import { useSpeech } from '../hooks/useSpeech'
+import { playAnswerSound } from '../lib/audio'
 
 export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const queue = useMemo(() => [...words].sort(compareForReview), [words])
@@ -9,6 +10,7 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const [index, setIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
   const [onlyDue, setOnlyDue] = useState(true)
+  const audioContextRef = useRef(null)
   const { speak, isSupported } = useSpeech();
 
 
@@ -33,6 +35,7 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
 
   function handleAnswer(known) {
     if (!card) return
+    playAnswerSound(audioContextRef)
     onReview(card.id, known)
     setFlipped(false)
   }

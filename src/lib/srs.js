@@ -66,5 +66,5 @@ export function reviewWord(word, known) {
 }
 
 export function isLearned(word) {
-  return word.repetitions >= 2 || word.interval >= 6
+  return word.correctCount > 0 || word.repetitions >= 2 || word.interval >= 6
 }

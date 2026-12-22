@@ -8,6 +8,7 @@ import {
   DownloadIcon,
   MoonIcon,
   QuizIcon,
+  SettingsIcon,
   SunIcon,
   UploadIcon,
 } from './components/Icons'
@@ -22,6 +23,7 @@ const TABS = [
   { id: 'cards', label: 'Карточки', icon: CardsIcon },
   { id: 'quiz', label: 'Тест', icon: QuizIcon },
   { id: 'stats', label: 'Статистика', icon: ChartIcon },
+  { id: 'settings', label: 'Настройки', icon: SettingsIcon },
 ]
 
 export default function App() {
@@ -132,13 +134,17 @@ export default function App() {
           </div>
         </header>
 
-        <div className="mb-6 grid grid-cols-3 gap-2">
+        <div className="mb-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
           <MiniStat label="Всего" value={vocab.stats.total} />
           <MiniStat label="Изучено" value={vocab.stats.learned} />
           <MiniStat label="Повторить" value={vocab.stats.due} />
+          <MiniStat
+            label="Тестов осталось"
+            value={Math.max(0, vocab.stats.quizDailyGoal - vocab.stats.quizzesToday)}
+          />
         </div>
 
-        <nav className="mb-6 grid grid-cols-4 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
+        <nav className="mb-6 grid grid-cols-5 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
           {TABS.map((item) => {
             const Icon = item.icon
             const active = tab === item.id
@@ -180,7 +186,6 @@ export default function App() {
             words={vocab.words}
             settings={vocab.settings}
             onReview={vocab.review}
-            onComplete={vocab.completeQuiz}
             onChangeDirection={(cardDirection) => vocab.updateSettings({ cardDirection })}
           />
         ) : null}
@@ -190,11 +195,113 @@ export default function App() {
             words={vocab.words}
             settings={vocab.settings}
             onReview={vocab.review}
+            onComplete={vocab.completeQuiz}
             onChangeDirection={(cardDirection) => vocab.updateSettings({ cardDirection })}
           />
         ) : null}
 
         {tab === 'stats' ? <Stats words={vocab.words} stats={vocab.stats} /> : null}
+
+        {tab === 'settings' ? (
+          <section className="space-y-4">
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="font-semibold text-slate-900 dark:text-white">Оформление</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Выберите тему приложения.</p>
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                {[
+                  { value: 'light', label: 'Светлая' },
+                  { value: 'dark', label: 'Тёмная' },
+                ].map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={vocab.settings.theme === option.value}
+                    onClick={() => vocab.updateSettings({ theme: option.value })}
+                    className={`rounded-2xl px-4 py-3 text-sm font-medium ring-1 transition ${
+                      vocab.settings.theme === option.value
+                        ? 'bg-indigo-600 text-white ring-indigo-600'
+                        : 'bg-white text-slate-600 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700 dark:hover:bg-slate-800'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="font-semibold text-slate-900 dark:text-white">Направление карточек</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                Выберите, что показывать первым: слово или перевод.
+              </p>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                {[
+                  { value: 'term-to-translation', label: 'Слово → перевод' },
+                  { value: 'translation-to-term', label: 'Перевод → слово' },
+                ].map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    aria-pressed={vocab.settings.cardDirection === option.value}
+                    onClick={() => vocab.updateSettings({ cardDirection: option.value })}
+                    className={`rounded-2xl px-4 py-3 text-sm font-medium ring-1 transition ${
+                      vocab.settings.cardDirection === option.value
+                        ? 'bg-indigo-600 text-white ring-indigo-600'
+                        : 'bg-white text-slate-600 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700 dark:hover:bg-slate-800'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="font-semibold text-slate-900 dark:text-white">Цель на день</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                Сколько тестов вы хотите проходить каждый день?
+              </p>
+              <label className="mt-4 flex max-w-xs items-center gap-3 text-sm font-medium text-slate-700 dark:text-slate-200">
+                Тестов в день
+                <input
+                  type="number"
+                  min="1"
+                  max="100"
+                  step="1"
+                  value={vocab.settings.quizDailyGoal}
+                  onChange={(event) => {
+                    const goal = Number(event.target.value)
+                    if (Number.isSafeInteger(goal) && goal >= 1 && goal <= 100) {
+                      vocab.updateSettings({ quizDailyGoal: goal })
+                    }
+                  }}
+                  className="w-24 rounded-xl border border-slate-200 bg-white px-3 py-2 text-center text-slate-900 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                />
+              </label>
+              <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
+                Сегодня пройдено {vocab.stats.quizzesToday} из {vocab.stats.quizDailyGoal} тестов
+              </p>
+              <div
+                className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"
+                role="progressbar"
+                aria-label="Прогресс дневной цели тестов"
+                aria-valuemin={0}
+                aria-valuemax={vocab.stats.quizDailyGoal}
+                aria-valuenow={Math.min(vocab.stats.quizzesToday, vocab.stats.quizDailyGoal)}
+              >
+                <div
+                  className="h-full rounded-full bg-indigo-500 transition-all"
+                  style={{
+                    width: `${Math.min(
+                      100,
+                      (vocab.stats.quizzesToday / vocab.stats.quizDailyGoal) * 100,
+                    )}%`,
+                  }}
+                />
+              </div>
+            </div>
+          </section>
+        ) : null}
       </div>
 
       <WordForm

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { compareForReview, isDue } from '../lib/srs'
+import { isDue } from '../lib/srs'
 import { FlipIcon, VolumeIcon } from './Icons'
 import { useSpeech } from '../hooks/useSpeech'
+import { playAnswerSound } from '../lib/audio'
 
 export function Quiz({ words, settings, onReview, onChangeDirection, onComplete }) {
   const [onlyDue, setOnlyDue] = useState(true)
@@ -41,36 +42,20 @@ export function Quiz({ words, settings, onReview, onChangeDirection, onComplete 
   function handleSelect(choice) {
     if (selected !== null || !item) return
     const known = choice === item.answer
-    if (known && typeof window.AudioContext === 'function') {
-      const audioContext = audioContextRef.current ?? new window.AudioContext()
-      audioContextRef.current = audioContext
-
-      const now = audioContext.currentTime
-      const oscillator = audioContext.createOscillator()
-      const gain = audioContext.createGain()
-      oscillator.type = 'sine'
-      oscillator.frequency.setValueAtTime(660, now)
-      oscillator.frequency.setValueAtTime(880, now + 0.09)
-      gain.gain.setValueAtTime(0.0001, now)
-      gain.gain.exponentialRampToValueAtTime(0.12, now + 0.015)
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22)
-      oscillator.connect(gain)
-      gain.connect(audioContext.destination)
-      oscillator.start(now)
-      oscillator.stop(now + 0.23)
-    }
+    if (known) playAnswerSound(audioContextRef)
     setSelected(choice)
     setScore((prev) => ({
       correct: prev.correct + (known ? 1 : 0),
       total: prev.total + 1,
     }))
     onReview(item.word.id, known)
+    if (index + 1 >= items.length) onComplete()
   }
 
   function handleNext() {
     if (index + 1 >= items.length) {
       setFinished(true)
-      onComplete()
+      playCompletionSound(audioContextRef)
       return
     }
     setIndex((value) => value + 1)
@@ -116,6 +101,7 @@ export function Quiz({ words, settings, onReview, onChangeDirection, onComplete 
         title="Тест завершён"
         text={`Правильно ${score.correct} из ${score.total} · ${percent}%`}
       >
+        <CatThumbsUp />
         <button
           type="button"
           onClick={() => resetSession()}
@@ -219,9 +205,8 @@ export function Quiz({ words, settings, onReview, onChangeDirection, onComplete 
 }
 
 function buildSession(words, onlyDue, frontIsTerm) {
-  const sorted = [...words].sort(compareForReview)
-  const pool = onlyDue ? sorted.filter((word) => isDue(word)) : sorted
-  return buildQuizItems(pool, words, frontIsTerm)
+  const pool = onlyDue ? words.filter((word) => isDue(word)) : words
+  return shuffle(buildQuizItems(pool, words, frontIsTerm)).slice(0, 10)
 }
 
 function countUniqueAnswers(words, frontIsTerm) {
@@ -284,4 +269,89 @@ function EmptyState({ title, text, children }) {
       {children}
     </div>
   )
+}
+
+function CatThumbsUp() {
+  return (
+    <svg
+      className="mx-auto mt-5 h-36 w-36"
+      viewBox="0 0 128 128"
+      fill="none"
+      role="img"
+      aria-label="Рыжий кот показывает большой палец вверх"
+    >
+      <ellipse cx="62" cy="117" rx="33" ry="5" fill="#CBD5E1" opacity=".55" />
+      <path
+        d="M37 99c-13 3-20-4-18-13 1-5 5-8 10-10"
+        stroke="#9A3412"
+        strokeWidth="8"
+        strokeLinecap="round"
+      />
+      <path
+        d="M39 115c-5-14-2-29 7-39l10-10h26l11 11c7 9 10 21 7 38H39Z"
+        fill="#F97316"
+        stroke="#9A3412"
+        strokeWidth="3"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M45 42 39 15l24 13c7-2 14-2 21 0l23-13-4 29c5 7 7 15 5 23-3 15-17 25-35 25S41 82 38 67c-2-9 1-18 7-25Z"
+        fill="#FB923C"
+        stroke="#9A3412"
+        strokeWidth="3"
+        strokeLinejoin="round"
+      />
+      <path d="m45 27 13 7-10 8-3-15Zm49 0-13 7 10 8 3-15Z" fill="#FDBA74" />
+      <path
+        d="M48 53c4-4 9-4 13 0m15 0c4-4 9-4 13 0"
+        stroke="#7C2D12"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+      <path d="m67 61 5 4-5 4-5-4 5-4Z" fill="#7C2D12" />
+      <path
+        d="M67 69c-2 5-8 6-11 2m11-2c2 5 8 6 11 2m-42-9-13-3m13 9-13 2m55-8 13-3m-13 9 13 2"
+        stroke="#7C2D12"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      <path
+        d="M79 94h10c9-4 14-10 16-20l2-13c1-5 7-5 8 1l1 10 5-2c4-1 7 3 5 6l-2 4c3 2 3 5 1 7l-2 3c1 3-1 6-5 6h-12c-5 7-13 10-23 10h-4V94Z"
+        fill="#FDBA74"
+        stroke="#9A3412"
+        strokeWidth="3"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M28 34h5m-2.5-2.5v5m75 5h5m-2.5-2.5v5"
+        stroke="#F59E0B"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+    </svg>
+  )
+}
+
+function playCompletionSound(audioContextRef) {
+  if (typeof window.AudioContext !== 'function') return
+
+  const audioContext = audioContextRef.current ?? new window.AudioContext()
+  audioContextRef.current = audioContext
+  const notes = [523.25, 659.25, 783.99, 1046.5]
+  const startAt = audioContext.currentTime + 0.25
+
+  notes.forEach((frequency, index) => {
+    const start = startAt + index * 0.11
+    const oscillator = audioContext.createOscillator()
+    const gain = audioContext.createGain()
+    oscillator.type = 'sine'
+    oscillator.frequency.setValueAtTime(frequency, start)
+    gain.gain.setValueAtTime(0.0001, start)
+    gain.gain.exponentialRampToValueAtTime(0.1, start + 0.015)
+    gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.2)
+    oscillator.connect(gain)
+    gain.connect(audioContext.destination)
+    oscillator.start(start)
+    oscillator.stop(start + 0.21)
+  })
 }
