@@ -6,10 +6,8 @@ import {
   CardsIcon,
   ChartIcon,
   DownloadIcon,
-  MoonIcon,
   QuizIcon,
   SettingsIcon,
-  SunIcon,
   UploadIcon,
 } from './components/Icons'
 import { Stats } from './components/Stats'
@@ -23,16 +21,19 @@ const TABS = [
   { id: 'cards', label: 'Карточки', icon: CardsIcon },
   { id: 'quiz', label: 'Тест', icon: QuizIcon },
   { id: 'stats', label: 'Статистика', icon: ChartIcon },
-  { id: 'settings', label: 'Настройки', icon: SettingsIcon },
 ]
 
 export default function App() {
   const vocab = useVocab()
   const [tab, setTab] = useState('words')
+  const [learnedOnly, setLearnedOnly] = useState(false)
+  const [needsStudyOnly, setNeedsStudyOnly] = useState(false)
+  const [wordListResetKey, setWordListResetKey] = useState(0)
   const [formOpen, setFormOpen] = useState(false)
   const [editing, setEditing] = useState(null)
   const [toast, setToast] = useState('')
-  const fileRef = useRef(null)
+  const wordsFileRef = useRef(null)
+  const settingsFileRef = useRef(null)
 
   function showToast(message) {
     setToast(message)
@@ -57,10 +58,24 @@ export default function App() {
     showToast('Слово удалено')
   }
 
-  function handleExport() {
+  function handleExportWords() {
     const stamp = new Date().toISOString().slice(0, 10)
-    downloadJson(`vocab-${stamp}.json`, vocab.exportData())
-    showToast('Словарь экспортирован')
+    downloadJson(`vocab-words-${stamp}.json`, { words: vocab.words })
+    showToast('Слова экспортированы')
+  }
+
+  function handleExportSettings() {
+    const stamp = new Date().toISOString().slice(0, 10)
+    const { settings, completedQuizzes, dailyQuizProgress, quizStreak, lastQuizDate } =
+      vocab.exportData()
+    downloadJson(`vocab-settings-${stamp}.json`, {
+      settings,
+      completedQuizzes,
+      dailyQuizProgress,
+      quizStreak,
+      lastQuizDate,
+    })
+    showToast('Настройки экспортированы')
   }
 
   async function handleImport(event) {
@@ -70,11 +85,17 @@ export default function App() {
     try {
       const text = await file.text()
       const confirmed = window.confirm(
-        'Импорт заменит текущий словарь. Продолжить?',
+        'Импорт заменит данные, которые содержатся в выбранном JSON-файле. Продолжить?',
       )
       if (!confirmed) return
-      const count = vocab.importData(text)
-      showToast(`Импортировано слов: ${count}`)
+      const result = vocab.importData(text)
+      if (result.wordsImported && result.settingsImported) {
+        showToast(`Импортировано слов: ${result.wordCount} и настройки`)
+      } else if (result.wordsImported) {
+        showToast(`Импортировано слов: ${result.wordCount}`)
+      } else {
+        showToast('Настройки импортированы')
+      }
     } catch (error) {
       showToast(error.message || 'Не удалось импортировать файл')
     }
@@ -90,61 +111,24 @@ export default function App() {
       <div className="relative mx-auto flex min-h-svh max-w-3xl flex-col px-4 pb-24 pt-6 sm:px-6">
         <header className="mb-6 flex items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-indigo-500">Vocab</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-indigo-500">Словарик</p>
             <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white">
-              Карточки слов
+              Учим слова
             </h1>
           </div>
           <div className="flex items-center gap-1.5">
             <button
               type="button"
-              onClick={() =>
-                vocab.updateSettings({
-                  theme: vocab.settings.theme === 'dark' ? 'light' : 'dark',
-                })
-              }
+              onClick={() => setTab('settings')}
               className="rounded-2xl p-2.5 text-slate-500 hover:bg-white hover:shadow-sm dark:hover:bg-slate-900"
-              aria-label="Переключить тему"
+              aria-label="Настройки"
             >
-              {vocab.settings.theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+              <SettingsIcon />
             </button>
-            <button
-              type="button"
-              onClick={handleExport}
-              className="rounded-2xl p-2.5 text-slate-500 hover:bg-white hover:shadow-sm dark:hover:bg-slate-900"
-              aria-label="Экспорт JSON"
-            >
-              <DownloadIcon />
-            </button>
-            <button
-              type="button"
-              onClick={() => fileRef.current?.click()}
-              className="rounded-2xl p-2.5 text-slate-500 hover:bg-white hover:shadow-sm dark:hover:bg-slate-900"
-              aria-label="Импорт JSON"
-            >
-              <UploadIcon />
-            </button>
-            <input
-              ref={fileRef}
-              type="file"
-              accept="application/json,.json"
-              className="hidden"
-              onChange={handleImport}
-            />
           </div>
         </header>
 
-        <div className="mb-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <MiniStat label="Всего" value={vocab.stats.total} />
-          <MiniStat label="Изучено" value={vocab.stats.learned} />
-          <MiniStat label="Повторить" value={vocab.stats.due} />
-          <MiniStat
-            label="Тестов осталось"
-            value={Math.max(0, vocab.stats.quizDailyGoal - vocab.stats.quizzesToday)}
-          />
-        </div>
-
-        <nav className="mb-6 grid grid-cols-5 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
+        <nav className="mb-6 grid grid-cols-4 gap-2 rounded-2xl bg-white/80 p-1 ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/80 dark:ring-slate-800">
           {TABS.map((item) => {
             const Icon = item.icon
             const active = tab === item.id
@@ -165,10 +149,58 @@ export default function App() {
             )
           })}
         </nav>
+        <div className="mb-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <MiniStat
+            label="Всего"
+            value={vocab.stats.total}
+            active={tab === 'words' && !learnedOnly && !needsStudyOnly}
+            ariaLabel="Показать все слова"
+            onClick={() => {
+              setTab('words')
+              setLearnedOnly(false)
+              setNeedsStudyOnly(false)
+              setWordListResetKey((value) => value + 1)
+            }}
+          />
+          <MiniStat
+            label="Изучено"
+            value={vocab.stats.learned}
+            active={tab === 'words' && learnedOnly && !needsStudyOnly}
+            ariaLabel="Показать изученные слова"
+            onClick={() => {
+              setTab('words')
+              setLearnedOnly(true)
+              setNeedsStudyOnly(false)
+              setWordListResetKey((value) => value + 1)
+            }}
+          />
+          <MiniStat
+            label="Нужно изучить"
+            value={vocab.stats.total - vocab.stats.learned}
+            active={tab === 'words' && needsStudyOnly}
+            ariaLabel="Показать слова, которые нужно изучить"
+            onClick={() => {
+              setTab('words')
+              setLearnedOnly(false)
+              setNeedsStudyOnly(true)
+              setWordListResetKey((value) => value + 1)
+            }}
+          />
+          <MiniStat
+            label="Дней подряд"
+            value={vocab.stats.quizStreak}
+          />
+        </div>
+
 
         {tab === 'words' ? (
           <WordList
+            key={`${learnedOnly ? 'learned' : needsStudyOnly ? 'study' : 'all'}-${wordListResetKey}`}
             words={vocab.words}
+            learnedOnly={learnedOnly}
+            needsStudyOnly={needsStudyOnly}
+            onClearLearnedFilter={() => setLearnedOnly(false)}
+            onClearNeedsStudyFilter={() => setNeedsStudyOnly(false)}
             onAdd={() => {
               setEditing(null)
               setFormOpen(true)
@@ -300,6 +332,70 @@ export default function App() {
                 />
               </div>
             </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="font-semibold text-slate-900 dark:text-white">Слова</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                Импортируйте или экспортируйте слова отдельно от настроек.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => wordsFileRef.current?.click()}
+                  className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                >
+                  <UploadIcon className="h-4 w-4" />
+                  Загрузить слова
+                </button>
+                <button
+                  type="button"
+                  onClick={handleExportWords}
+                  className="inline-flex items-center gap-2 rounded-2xl bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700 dark:hover:bg-slate-800"
+                >
+                  <DownloadIcon className="h-4 w-4" />
+                  Выгрузить слова
+                </button>
+              </div>
+              <input
+                ref={wordsFileRef}
+                type="file"
+                accept="application/json,.json"
+                className="hidden"
+                onChange={handleImport}
+              />
+            </div>
+
+            <div className="rounded-3xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h2 className="font-semibold text-slate-900 dark:text-white">Настройки</h2>
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                Сохраните или загрузите настройки и прогресс тестов отдельно.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => settingsFileRef.current?.click()}
+                  className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                >
+                  <UploadIcon className="h-4 w-4" />
+                  Загрузить настройки
+                </button>
+                <button
+                  type="button"
+                  onClick={handleExportSettings}
+                  className="inline-flex items-center gap-2 rounded-2xl bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700 dark:hover:bg-slate-800"
+                >
+                  <DownloadIcon className="h-4 w-4" />
+                  Выгрузить настройки
+                </button>
+              </div>
+              <input
+                ref={settingsFileRef}
+                type="file"
+                accept="application/json,.json"
+                className="hidden"
+                onChange={handleImport}
+              />
+            </div>
           </section>
         ) : null}
       </div>
@@ -323,11 +419,30 @@ export default function App() {
   )
 }
 
-function MiniStat({ label, value }) {
-  return (
-    <div className="rounded-2xl bg-white/80 px-3 py-3 text-center ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/70 dark:ring-slate-800">
+function MiniStat({ label, value, onClick, active = false, ariaLabel }) {
+  const className = `w-full rounded-2xl bg-white/80 px-3 py-3 text-center ring-1 ring-slate-200 backdrop-blur dark:bg-slate-900/70 dark:ring-slate-800 ${
+    onClick
+      ? 'cursor-pointer transition hover:ring-2 hover:ring-indigo-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500'
+      : ''
+  }`
+  const content = (
+    <>
       <p className="text-lg font-semibold text-slate-900 dark:text-white">{value}</p>
       <p className="text-[11px] uppercase tracking-wide text-slate-400">{label}</p>
-    </div>
+    </>
+  )
+
+  return onClick ? (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={active}
+      aria-label={`${label}: ${value}. ${ariaLabel ?? ''}`}
+      className={className}
+    >
+      {content}
+    </button>
+  ) : (
+    <div className={className}>{content}</div>
   )
 }

@@ -11,9 +11,8 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
   const [flipped, setFlipped] = useState(false)
   const [onlyDue, setOnlyDue] = useState(true)
   const audioContextRef = useRef(null)
-  const { speak, isSupported } = useSpeech();
-
-
+  const { speak, isSupported } = useSpeech()
+  const lastSpokenCardRef = useRef(null)
 
   const visibleQueue = onlyDue ? queue.filter((word) => isDue(word)) : queue
   const card = visibleQueue[index] ?? null
@@ -30,6 +29,17 @@ export function Flashcards({ words, settings, onReview, onChangeDirection }) {
       setFlipped(false)
     }
   }, [index, visibleQueue.length])
+
+  useEffect(() => {
+    if (!card) {
+      lastSpokenCardRef.current = null
+      return
+    }
+    if (!isSupported || lastSpokenCardRef.current === card.id) return
+
+    lastSpokenCardRef.current = card.id
+    speak(card.term)
+  }, [card, isSupported, speak])
 
   const frontIsTerm = settings.cardDirection === 'term-to-translation'
 

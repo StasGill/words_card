@@ -1,4 +1,5 @@
 import { getLocalDateKey } from './utils'
+import initialVocabulary from '../assets/vocab-words-2026-12-24.json'
 
 const STORAGE_KEY = 'vocabApp'
 
@@ -13,10 +14,18 @@ export const DEFAULT_STATE = {
   settings: { ...DEFAULT_SETTINGS },
   completedQuizzes: 0,
   dailyQuizProgress: null,
+  quizStreak: 0,
+  lastQuizDate: null,
 }
 
 function isObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
+}
+
+function isValidDateKey(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false
+  const date = new Date(`${value}T00:00:00`)
+  return !Number.isNaN(date.getTime()) && getLocalDateKey(date) === value
 }
 
 function normalizeDailyQuizProgress(progress) {
@@ -99,20 +108,34 @@ export function loadState() {
     if (!raw) {
       return {
         ...DEFAULT_STATE,
+        words: initialVocabulary.words.map(normalizeWord).filter(Boolean),
         settings: { ...DEFAULT_SETTINGS },
         dailyQuizProgress: normalizeDailyQuizProgress(null),
+        vocabularyInitialized: true,
       }
     }
 
     const parsed = JSON.parse(raw)
-    const words = Array.isArray(parsed?.words)
+    const storedWords = Array.isArray(parsed?.words)
       ? parsed.words.map(normalizeWord).filter(Boolean)
-      : []
+      : null
+    const shouldSeedVocabulary =
+      parsed?.vocabularyInitialized !== true && (!storedWords || storedWords.length === 0)
+    const words = shouldSeedVocabulary
+      ? initialVocabulary.words.map(normalizeWord).filter(Boolean)
+      : storedWords ?? []
     const settings = normalizeSettings(parsed?.settings)
 
     const completedQuizzes =
       Number.isSafeInteger(parsed?.completedQuizzes) && parsed.completedQuizzes >= 0
         ? parsed.completedQuizzes
+        : 0
+    const lastQuizDate = isValidDateKey(parsed?.lastQuizDate)
+      ? parsed.lastQuizDate
+      : null
+    const quizStreak =
+      lastQuizDate && Number.isSafeInteger(parsed?.quizStreak) && parsed.quizStreak >= 0
+        ? parsed.quizStreak
         : 0
 
     return {
@@ -120,12 +143,17 @@ export function loadState() {
       settings,
       completedQuizzes,
       dailyQuizProgress: normalizeDailyQuizProgress(parsed?.dailyQuizProgress),
+      quizStreak,
+      lastQuizDate,
+      vocabularyInitialized: true,
     }
   } catch {
     return {
       ...DEFAULT_STATE,
+      words: initialVocabulary.words.map(normalizeWord).filter(Boolean),
       settings: { ...DEFAULT_SETTINGS },
       dailyQuizProgress: normalizeDailyQuizProgress(null),
+      vocabularyInitialized: true,
     }
   }
 }
@@ -139,17 +167,32 @@ export function saveState(state) {
     },
     completedQuizzes: state.completedQuizzes ?? 0,
     dailyQuizProgress: normalizeDailyQuizProgress(state.dailyQuizProgress),
+    quizStreak: state.quizStreak ?? 0,
+    lastQuizDate: state.lastQuizDate ?? null,
+    vocabularyInitialized: true,
   }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(payload))
 }
 
 export function parseImportPayload(raw) {
   const parsed = typeof raw === 'string' ? JSON.parse(raw) : raw
-  if (!isObject(parsed) || !Array.isArray(parsed.words)) {
-    throw new Error('Неверный формат файла: ожидается объект с массивом words')
+  if (!isObject(parsed)) {
+    throw new Error('Неверный формат JSON-файла')
   }
 
-  const words = parsed.words.map(normalizeWord).filter(Boolean)
+  const hasWords = Object.prototype.hasOwnProperty.call(parsed, 'words')
+  const hasSettings = Object.prototype.hasOwnProperty.call(parsed, 'settings')
+  if (!hasWords && !hasSettings) {
+    throw new Error('В JSON-файле не найдены слова или настройки')
+  }
+  if (hasWords && !Array.isArray(parsed.words)) {
+    throw new Error('Неверный формат файла: words должен быть массивом')
+  }
+  if (hasSettings && !isObject(parsed.settings)) {
+    throw new Error('Неверный формат файла: settings должен быть объектом')
+  }
+
+  const words = hasWords ? parsed.words.map(normalizeWord).filter(Boolean) : null
   const settings = isObject(parsed.settings) ? normalizeSettings(parsed.settings) : null
   const completedQuizzes =
     Number.isSafeInteger(parsed.completedQuizzes) && parsed.completedQuizzes >= 0
@@ -159,6 +202,26 @@ export function parseImportPayload(raw) {
     parsed.dailyQuizProgress === undefined
       ? null
       : normalizeDailyQuizProgress(parsed.dailyQuizProgress)
+  const quizStreakProvided =
+    Object.prototype.hasOwnProperty.call(parsed, 'quizStreak') &&
+    Object.prototype.hasOwnProperty.call(parsed, 'lastQuizDate')
+  const lastQuizDate = isValidDateKey(parsed.lastQuizDate) ? parsed.lastQuizDate : null
+  const quizStreak =
+    quizStreakProvided &&
+    Number.isSafeInteger(parsed.quizStreak) &&
+    parsed.quizStreak >= 0
+      ? parsed.quizStreak
+      : quizStreakProvided
+        ? 0
+        : null
 
-  return { words, settings, completedQuizzes, dailyQuizProgress }
+  return {
+    words,
+    settings,
+    completedQuizzes,
+    dailyQuizProgress,
+    quizStreak,
+    lastQuizDate,
+    quizStreakProvided,
+  }
 }

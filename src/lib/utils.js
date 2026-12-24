@@ -47,6 +47,12 @@ export function getLocalDateKey(date = new Date()) {
   return `${year}-${month}-${day}`
 }
 
+export function getPreviousLocalDateKey(date = new Date()) {
+  return getLocalDateKey(
+    new Date(date.getFullYear(), date.getMonth(), date.getDate() - 1),
+  )
+}
+
 export function downloadJson(filename, data) {
   const blob = new Blob([JSON.stringify(data, null, 2)], {
     type: 'application/json',

@@ -1,7 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { loadState, parseImportPayload, saveState } from '../lib/storage'
 import { getDueWords, isLearned, reviewWord } from '../lib/srs'
-import { createWord, getLocalDateKey } from '../lib/utils'
+import {
+  createWord,
+  getLocalDateKey,
+  getPreviousLocalDateKey,
+} from '../lib/utils'
 
 export function useVocab() {
   const [state, setState] = useState(() => loadState())
@@ -64,7 +68,9 @@ export function useVocab() {
   }, [])
 
   const completeQuiz = useCallback(() => {
-    const today = getLocalDateKey()
+    const now = new Date()
+    const today = getLocalDateKey(now)
+    const yesterday = getPreviousLocalDateKey(now)
     setState((prev) => ({
       ...prev,
       completedQuizzes: prev.completedQuizzes + 1,
@@ -73,6 +79,13 @@ export function useVocab() {
         count:
           (prev.dailyQuizProgress?.date === today ? prev.dailyQuizProgress.count : 0) + 1,
       },
+      quizStreak:
+        prev.lastQuizDate === today
+          ? Math.max(1, prev.quizStreak)
+          : prev.lastQuizDate === yesterday
+            ? prev.quizStreak + 1
+            : 1,
+      lastQuizDate: today,
     }))
   }, [])
 
@@ -80,18 +93,25 @@ export function useVocab() {
     const parsed = parseImportPayload(raw)
     setState((prev) => ({
       ...prev,
-      words: parsed.words,
+      words: parsed.words ?? prev.words,
       settings: parsed.settings
         ? { ...prev.settings, ...parsed.settings }
         : prev.settings,
       completedQuizzes: parsed.completedQuizzes ?? prev.completedQuizzes,
       dailyQuizProgress: parsed.dailyQuizProgress ?? prev.dailyQuizProgress,
+      quizStreak: parsed.quizStreakProvided ? parsed.quizStreak : prev.quizStreak,
+      lastQuizDate: parsed.quizStreakProvided ? parsed.lastQuizDate : prev.lastQuizDate,
     }))
-    return parsed.words.length
+    return {
+      wordsImported: parsed.words !== null,
+      wordCount: parsed.words?.length ?? 0,
+      settingsImported: parsed.settings !== null,
+    }
   }, [])
 
   const exportData = useCallback(() => state, [state])
   const today = getLocalDateKey()
+  const yesterday = getPreviousLocalDateKey()
 
   const stats = useMemo(() => {
     const total = state.words.length
@@ -99,6 +119,10 @@ export function useVocab() {
     const learned = state.words.filter(isLearned).length
     const quizzesToday =
       state.dailyQuizProgress?.date === today ? state.dailyQuizProgress.count : 0
+    const quizStreak =
+      state.lastQuizDate === today || state.lastQuizDate === yesterday
+        ? state.quizStreak
+        : 0
     return {
       total,
       due,
@@ -106,13 +130,17 @@ export function useVocab() {
       completedQuizzes: state.completedQuizzes,
       quizzesToday,
       quizDailyGoal: state.settings.quizDailyGoal,
+      quizStreak,
     }
   }, [
     state.words,
     state.completedQuizzes,
     state.dailyQuizProgress,
     state.settings.quizDailyGoal,
+    state.quizStreak,
+    state.lastQuizDate,
     today,
+    yesterday,
   ])
 
   return {

@@ -1,0 +1,3774 @@
+{
+  "words": [
+    {
+      "id": "pl-001",
+      "term": "cześć",
+      "translation": "привет",
+      "transcription": "[t͡ʂɛɕt͡ɕ]",
+      "example": "Cześć! Jak się masz?",
+      "tags": [
+        "приветствие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:58:30.146Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-002",
+      "term": "dzień dobry",
+      "translation": "добрый день",
+      "transcription": "[d͡ʑɛɲ ˈdɔ.brɨ]",
+      "example": "Dzień dobry, jak się pan ma?",
+      "tags": [
+        "приветствие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:58:34.076Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-003",
+      "term": "dobry wieczór",
+      "translation": "добрый вечер",
+      "transcription": "[ˈdɔ.brɨ ˈvjɛ.t͡ʂur]",
+      "example": "Dobry wieczór, miło mi pana poznać.",
+      "tags": [
+        "приветствие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:10.559Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-004",
+      "term": "do widzenia",
+      "translation": "до свидания",
+      "transcription": "[dɔ viˈd͡zɛ.ɲa]",
+      "example": "Dziękuję i do widzenia!",
+      "tags": [
+        "прощание"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:58:39.363Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-005",
+      "term": "dziękuję",
+      "translation": "спасибо",
+      "transcription": "[d͡ʑɛŋˈku.jɛ]",
+      "example": "Dziękuję za pomoc.",
+      "tags": [
+        "вежливость"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:58:43.043Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-006",
+      "term": "proszę",
+      "translation": "пожалуйста",
+      "transcription": "[ˈprɔ.ʂɛ]",
+      "example": "Proszę, usiądź tutaj.",
+      "tags": [
+        "вежливость"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:31.172Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 0,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-007",
+      "term": "przepraszam",
+      "translation": "извините",
+      "transcription": "[pʂɛˈpra.ʂam]",
+      "example": "Przepraszam, gdzie jest dworzec?",
+      "tags": [
+        "вежливость"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:28.442Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-008",
+      "term": "tak",
+      "translation": "да",
+      "transcription": "[tak]",
+      "example": "Tak, rozumiem.",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:59:15.959Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-009",
+      "term": "nie",
+      "translation": "нет",
+      "transcription": "[ɲɛ]",
+      "example": "Nie, dziękuję.",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:04:05.461Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-010",
+      "term": "dobrze",
+      "translation": "хорошо",
+      "transcription": "[ˈdɔ.bʐɛ]",
+      "example": "Wszystko dobrze, dziękuję.",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:08:40.939Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-011",
+      "term": "dom",
+      "translation": "дом",
+      "transcription": "[dɔm]",
+      "example": "Mój dom jest duży.",
+      "tags": [
+        "дом"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:30.638Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-012",
+      "term": "mieszkanie",
+      "translation": "квартира",
+      "transcription": "[mʲɛʂˈka.ɲɛ]",
+      "example": "Mam małe mieszkanie w Gdańsku.",
+      "tags": [
+        "дом",
+        "жильё"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:38.423Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-013",
+      "term": "rodzina",
+      "translation": "семья",
+      "transcription": "[rɔˈd͡ʑi.na]",
+      "example": "Moja rodzina mieszka w Polsce.",
+      "tags": [
+        "семья"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:01.855Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-014",
+      "term": "żona",
+      "translation": "жена",
+      "transcription": "[ˈʐɔ.na]",
+      "example": "Moja żona jest bardzo miła.",
+      "tags": [
+        "семья"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T18:03:20.341Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-015",
+      "term": "mąż",
+      "translation": "муж",
+      "transcription": "[mɔ̃ʂ]",
+      "example": "Jej mąż pracuje za granicą.",
+      "tags": [
+        "семья"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:58.905Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-016",
+      "term": "dziecko",
+      "translation": "ребёнок",
+      "transcription": "[ˈd͡ʑɛt͡skɔ]",
+      "example": "To dziecko jest bardzo miłe.",
+      "tags": [
+        "семья"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:05.515Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-017",
+      "term": "woda",
+      "translation": "вода",
+      "transcription": "[ˈvɔ.da]",
+      "example": "Poproszę szklankę wody.",
+      "tags": [
+        "еда",
+        "напитки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:10.749Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-018",
+      "term": "jedzenie",
+      "translation": "еда",
+      "transcription": "[jɛˈd͡zɛ.ɲɛ]",
+      "example": "Lubię polskie jedzenie.",
+      "tags": [
+        "еда"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:14.230Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-019",
+      "term": "chleb",
+      "translation": "хлеб",
+      "transcription": "[xlɛp]",
+      "example": "Kupuję świeży chleb.",
+      "tags": [
+        "еда",
+        "покупки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:08:02.908Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-020",
+      "term": "kawa",
+      "translation": "кофе",
+      "transcription": "[ˈka.va]",
+      "example": "Rano piję kawę.",
+      "tags": [
+        "еда",
+        "напитки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:16.531Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-021",
+      "term": "sklep",
+      "translation": "магазин",
+      "transcription": "[sklɛp]",
+      "example": "Idę do sklepu po zakupy.",
+      "tags": [
+        "покупки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:18.997Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-022",
+      "term": "pieniądze",
+      "translation": "деньги",
+      "transcription": "[pʲɛˈɲɔ̃.d͡zɛ]",
+      "example": "Nie mam teraz pieniędzy.",
+      "tags": [
+        "покупки",
+        "финансы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:21.729Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-023",
+      "term": "praca",
+      "translation": "работа",
+      "transcription": "[ˈpra.t͡sa]",
+      "example": "Szukam nowej pracy.",
+      "tags": [
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:41.845Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-024",
+      "term": "samochód",
+      "translation": "автомобиль",
+      "transcription": "[ˈsa.mɔ.xut]",
+      "example": "Mój samochód jest stary.",
+      "tags": [
+        "транспорт"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:34.654Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-025",
+      "term": "pociąg",
+      "translation": "поезд",
+      "transcription": "[ˈpɔ.t͡ɕɔŋk]",
+      "example": "Jadę pociągiem do Warszawy.",
+      "tags": [
+        "транспорт",
+        "путешествия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:24.063Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-026",
+      "term": "samolot",
+      "translation": "самолёт",
+      "transcription": "[ˈsa.mɔ.lɔt]",
+      "example": "Lecę samolotem na wakacje.",
+      "tags": [
+        "транспорт",
+        "путешествия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:26.463Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-027",
+      "term": "miasto",
+      "translation": "город",
+      "transcription": "[ˈmʲas.tɔ]",
+      "example": "Gdańsk to piękne miasto.",
+      "tags": [
+        "город"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:38:50.913Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-028",
+      "term": "ulica",
+      "translation": "улица",
+      "transcription": "[uˈlʲi.t͡sa]",
+      "example": "Mieszkam na tej ulicy.",
+      "tags": [
+        "город",
+        "навигация"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:32.245Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-029",
+      "term": "czas",
+      "translation": "время",
+      "transcription": "[t͡ʂas]",
+      "example": "Nie mam teraz czasu.",
+      "tags": [
+        "время"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:54:37.229Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-030",
+      "term": "dzisiaj",
+      "translation": "сегодня",
+      "transcription": "[ˈd͡ʑi.ɕaj]",
+      "example": "Dzisiaj idę do pracy.",
+      "tags": [
+        "время"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:13.271Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-031",
+      "term": "jutro",
+      "translation": "завтра",
+      "transcription": "[ˈju.trɔ]",
+      "example": "Jutro mam wolny dzień.",
+      "tags": [
+        "время"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:57:49.346Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-032",
+      "term": "wczoraj",
+      "translation": "вчера",
+      "transcription": "[ˈft͡ʂɔ.raj]",
+      "example": "Wczoraj byłem w domu.",
+      "tags": [
+        "время"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:42.005Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-033",
+      "term": "rozumiem",
+      "translation": "понимаю",
+      "transcription": "[rɔˈzu.mʲɛm]",
+      "example": "Tak, wszystko rozumiem.",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:19:09.821Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-034",
+      "term": "nie rozumiem",
+      "translation": "не понимаю",
+      "transcription": "[ɲɛ rɔˈzu.mʲɛm]",
+      "example": "Przepraszam, nie rozumiem po polsku.",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:57:51.328Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-035",
+      "term": "mówić",
+      "translation": "говорить",
+      "transcription": "[ˈmu.vit͡ɕ]",
+      "example": "Czy mówisz po polsku?",
+      "tags": [
+        "общение",
+        "глаголы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:57:52.447Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-036",
+      "term": "mieszkać",
+      "translation": "жить, проживать",
+      "transcription": "[ˈmʲɛʂ.kat͡ɕ]",
+      "example": "Mieszkam w Gdańsku.",
+      "tags": [
+        "глаголы",
+        "жильё"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:53:21.912Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-037",
+      "term": "pracować",
+      "translation": "работать",
+      "transcription": "[praˈt͡sɔ.vat͡ɕ]",
+      "example": "Pracuję na statku.",
+      "tags": [
+        "глаголы",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:57:54.114Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-038",
+      "term": "lubić",
+      "translation": "любить, нравиться",
+      "transcription": "[ˈlu.bit͡ɕ]",
+      "example": "Lubię uczyć się polskiego.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:12.472Z",
+      "nextReview": "2026-12-30T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-039",
+      "term": "potrzebować",
+      "translation": "нуждаться, требоваться",
+      "transcription": "[pɔtʂɛˈbɔ.vat͡ɕ]",
+      "example": "Potrzebuję pomocy.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:56:54.220Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-040",
+      "term": "pomoc",
+      "translation": "помощь",
+      "transcription": "[ˈpɔ.mɔt͡s]",
+      "example": "Czy możesz mi pomóc?",
+      "tags": [
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:52:33.996Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-041",
+      "term": "doświadczenie",
+      "translation": "опыт",
+      "transcription": "[dɔɕ.fjatˈt͡ʂɛ.ɲɛ]",
+      "example": "Mam duże doświadczenie zawodowe.",
+      "tags": [
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:57:59.862Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-042",
+      "term": "możliwość",
+      "translation": "возможность",
+      "transcription": "[mɔʐˈli.vɔɕt͡ɕ]",
+      "example": "Czy jest możliwość zmiany terminu?",
+      "tags": [
+        "общение",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:57:45.041Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-043",
+      "term": "odpowiedzialność",
+      "translation": "ответственность",
+      "transcription": "[ɔt.pɔ.vʲɛ.d͡ʑalˈnɔɕt͡ɕ]",
+      "example": "To duża odpowiedzialność.",
+      "tags": [
+        "работа",
+        "характер"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:02.148Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-044",
+      "term": "zdecydować",
+      "translation": "решить, принять решение",
+      "transcription": "[zɛt͡s.dɛˈdɔ.vat͡ɕ]",
+      "example": "Muszę zdecydować, co zrobić.",
+      "tags": [
+        "глаголы",
+        "решения"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:05.347Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-045",
+      "term": "wyjaśnić",
+      "translation": "объяснить",
+      "transcription": "[vɨˈjaɕ.ɲit͡ɕ]",
+      "example": "Czy możesz mi to wyjaśnić?",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:08.762Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-046",
+      "term": "zachowanie",
+      "translation": "поведение",
+      "transcription": "[za.xɔˈva.ɲɛ]",
+      "example": "Nie podoba mi się jego zachowanie.",
+      "tags": [
+        "характер",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:12.012Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-047",
+      "term": "osiągnąć",
+      "translation": "достичь",
+      "transcription": "[ɔˈɕɔŋ.ɡnɔɲt͡ɕ]",
+      "example": "Chcę osiągnąć swój cel.",
+      "tags": [
+        "глаголы",
+        "развитие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:16.239Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-048",
+      "term": "zauważyć",
+      "translation": "заметить",
+      "transcription": "[zaˈu.va.ʐɨt͡ɕ]",
+      "example": "Zauważyłem coś dziwnego.",
+      "tags": [
+        "глаголы",
+        "восприятие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:28.155Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-049",
+      "term": "zależeć",
+      "translation": "зависеть",
+      "transcription": "[zaˈlɛ.ʐɛt͡ɕ]",
+      "example": "Wszystko zależy od pogody.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:15.161Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-050",
+      "term": "zamiast",
+      "translation": "вместо",
+      "transcription": "[ˈza.mʲast]",
+      "example": "Piję herbatę zamiast kawy.",
+      "tags": [
+        "предлоги",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T18:02:51.698Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-051",
+      "term": "chociaż",
+      "translation": "хотя",
+      "transcription": "[ˈxɔ.t͡ɕaʂ]",
+      "example": "Chociaż jestem zmęczony, pójdę na spacer.",
+      "tags": [
+        "союзы",
+        "грамматика"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:17.612Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-052",
+      "term": "ponieważ",
+      "translation": "потому что",
+      "transcription": "[pɔˈɲɛ.vaʂ]",
+      "example": "Nie wychodzę, ponieważ pada deszcz.",
+      "tags": [
+        "союзы",
+        "грамматика"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:55.393Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-053",
+      "term": "właściwie",
+      "translation": "собственно, вообще-то",
+      "transcription": "[vwaɕˈt͡ɕi.vʲɛ]",
+      "example": "Właściwie nie wiem, co o tym myśleć.",
+      "tags": [
+        "наречия",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:22.228Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-054",
+      "term": "przynajmniej",
+      "translation": "по крайней мере",
+      "transcription": "[pʂɨˈnajm.ɲɛj]",
+      "example": "Zostań przynajmniej na godzinę.",
+      "tags": [
+        "наречия",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:33.779Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-055",
+      "term": "wystarczający",
+      "translation": "достаточный",
+      "transcription": "[vɨ.starˈt͡ʂa.jɔn.t͡sɨ]",
+      "example": "Mam wystarczająco dużo czasu.",
+      "tags": [
+        "прилагательные",
+        "количество"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T20:06:35.871Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-056",
+      "term": "niezbędny",
+      "translation": "необходимый",
+      "transcription": "[ɲɛzˈbɛn.dnɨ]",
+      "example": "Paszport jest niezbędny podczas podróży.",
+      "tags": [
+        "прилагательные",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:52:43.045Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-057",
+      "term": "świadczenie",
+      "translation": "пособие, выплата",
+      "transcription": "[ɕ.fjatˈt͡ʂɛ.ɲɛ]",
+      "example": "Złożyłem wniosek o świadczenie.",
+      "tags": [
+        "документы",
+        "финансы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:37.128Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-058",
+      "term": "wniosek",
+      "translation": "заявление, ходатайство",
+      "transcription": "[ˈvɲɔ.sɛk]",
+      "example": "Muszę złożyć wniosek o kartę pobytu.",
+      "tags": [
+        "документы",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:44.510Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-059",
+      "term": "zaświadczenie",
+      "translation": "справка, удостоверение",
+      "transcription": "[za.ɕ.fjaˈt͡ʂɛ.ɲɛ]",
+      "example": "Potrzebuję zaświadczenia z pracy.",
+      "tags": [
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:43.979Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-060",
+      "term": "zameldowanie",
+      "translation": "регистрация по месту жительства",
+      "transcription": "[za.mɛl.dɔˈva.ɲɛ]",
+      "example": "Czy mam obowiązek zameldowania?",
+      "tags": [
+        "документы",
+        "жильё"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T20:06:42.971Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-061",
+      "term": "umowa",
+      "translation": "договор",
+      "transcription": "[uˈmɔ.va]",
+      "example": "Przeczytałem dokładnie całą umowę.",
+      "tags": [
+        "работа",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:58:47.594Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-062",
+      "term": "wynagrodzenie",
+      "translation": "заработная плата, вознаграждение",
+      "transcription": "[vɨ.na.ɡrɔˈd͡zɛ.ɲɛ]",
+      "example": "Kiedy otrzymam wynagrodzenie?",
+      "tags": [
+        "работа",
+        "финансы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:02:45.112Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-063",
+      "term": "zwolnienie",
+      "translation": "увольнение; освобождение; больничный",
+      "transcription": "[zvɔlˈɲɛ.ɲɛ]",
+      "example": "Dostałem zwolnienie lekarskie.",
+      "tags": [
+        "работа",
+        "здоровье"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:22.497Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-064",
+      "term": "ubezpieczenie",
+      "translation": "страхование, страховка",
+      "transcription": "[u.bɛz.pʲɛˈt͡ʂɛ.ɲɛ]",
+      "example": "Mam ubezpieczenie zdrowotne.",
+      "tags": [
+        "здоровье",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:02:48.379Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-065",
+      "term": "opłata",
+      "translation": "плата, оплата, сбор",
+      "transcription": "[ɔˈpwa.ta]",
+      "example": "Czy opłata jest już uwzględniona?",
+      "tags": [
+        "финансы",
+        "покупки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:02:51.345Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-066",
+      "term": "reklamacja",
+      "translation": "претензия, рекламация",
+      "transcription": "[rɛ.klaˈma.t͡sja]",
+      "example": "Chciałbym złożyć reklamację.",
+      "tags": [
+        "покупки",
+        "услуги"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:29.977Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-067",
+      "term": "naprawa",
+      "translation": "ремонт",
+      "transcription": "[naˈpra.va]",
+      "example": "Samochód wymaga naprawy.",
+      "tags": [
+        "транспорт",
+        "услуги"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T20:07:10.751Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-068",
+      "term": "awaria",
+      "translation": "поломка, авария, неисправность",
+      "transcription": "[aˈva.rja]",
+      "example": "Mamy awarię samochodu.",
+      "tags": [
+        "транспорт",
+        "техника"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T20:06:25.323Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-069",
+      "term": "przesiadka",
+      "translation": "пересадка",
+      "transcription": "[pʂɛˈɕat.ka]",
+      "example": "Czy muszę zrobić przesiadkę w Warszawie?",
+      "tags": [
+        "транспорт",
+        "путешествия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:02:55.011Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-070",
+      "term": "opóźnienie",
+      "translation": "задержка, опоздание",
+      "transcription": "[ɔ.puʑˈɲɛ.ɲɛ]",
+      "example": "Pociąg ma trzydzieści minut opóźnienia.",
+      "tags": [
+        "транспорт",
+        "время"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:15.078Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-071",
+      "term": "zakwaterowanie",
+      "translation": "размещение, проживание",
+      "transcription": "[za.kva.tɛ.rɔˈva.ɲɛ]",
+      "example": "Czy zakwaterowanie jest wliczone w cenę?",
+      "tags": [
+        "путешествия",
+        "жильё"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:57:39.559Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-072",
+      "term": "zakupy",
+      "translation": "покупки",
+      "transcription": "[zaˈku.pɨ]",
+      "example": "W sobotę robię zakupy.",
+      "tags": [
+        "покупки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:18.661Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-073",
+      "term": "oszczędzać",
+      "translation": "экономить, откладывать деньги",
+      "transcription": "[ɔʂˈt͡ʂɛn.d͡zat͡ɕ]",
+      "example": "Chcę oszczędzać pieniądze na mieszkanie.",
+      "tags": [
+        "финансы",
+        "глаголы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:53:07.179Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-074",
+      "term": "wydawać",
+      "translation": "тратить; издавать",
+      "transcription": "[vɨˈda.vat͡ɕ]",
+      "example": "Nie chcę wydawać zbyt dużo pieniędzy.",
+      "tags": [
+        "финансы",
+        "глаголы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T18:03:25.294Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-075",
+      "term": "przeprowadzić się",
+      "translation": "переехать",
+      "transcription": "[pʂɛ.prɔˈva.d͡ʑit͡ɕ ɕɛ]",
+      "example": "Chcemy przeprowadzić się do większego mieszkania.",
+      "tags": [
+        "глаголы",
+        "жильё"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:17.049Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-076",
+      "term": "przyzwyczaić się",
+      "translation": "привыкнуть",
+      "transcription": "[pʂɨ.zɨˈft͡ʂa.it͡ɕ ɕɛ]",
+      "example": "Musiałem przyzwyczaić się do nowej pracy.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:04:27.963Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-077",
+      "term": "zmartwiony",
+      "translation": "обеспокоенный, встревоженный",
+      "transcription": "[zmarˈt͡fjɔnɨ]",
+      "example": "Jestem trochę zmartwiony tą sytuacją.",
+      "tags": [
+        "эмоции",
+        "прилагательные"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:22.044Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-078",
+      "term": "rozczarowany",
+      "translation": "разочарованный",
+      "transcription": "[rɔʂ.t͡ʂa.rɔˈva.nɨ]",
+      "example": "Jestem rozczarowany wynikiem.",
+      "tags": [
+        "эмоции",
+        "прилагательные"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:39.644Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-079",
+      "term": "cierpliwość",
+      "translation": "терпение",
+      "transcription": "[t͡ɕɛrˈpli.vɔɕt͡ɕ]",
+      "example": "Nauka języka wymaga cierpliwości.",
+      "tags": [
+        "характер",
+        "обучение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:29.447Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-080",
+      "term": "zdecydowanie",
+      "translation": "определённо, решительно",
+      "transcription": "[zɛt͡s.dɛ.dɔˈva.ɲɛ]",
+      "example": "Zdecydowanie wolę mieszkać nad morzem.",
+      "tags": [
+        "наречия",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:47.673Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-081",
+      "term": "przedsięwzięcie",
+      "translation": "предприятие, начинание, проект",
+      "transcription": "[pʂɛt͡ɕɛɲˈʑɛɲt͡ɕɛ]",
+      "example": "To bardzo ryzykowne przedsięwzięcie.",
+      "tags": [
+        "работа",
+        "бизнес"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:53:18.813Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-082",
+      "term": "uwarunkowania",
+      "translation": "условия, факторы, предпосылки",
+      "transcription": "[u.va.run.kɔˈva.ɲa]",
+      "example": "Musimy uwzględnić wszystkie uwarunkowania.",
+      "tags": [
+        "абстрактные понятия",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:32.479Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-083",
+      "term": "konsekwencja",
+      "translation": "последствие; последовательность",
+      "transcription": "[kɔn.sɛˈkvɛn.t͡sja]",
+      "example": "Każda decyzja ma swoje konsekwencje.",
+      "tags": [
+        "абстрактные понятия",
+        "решения"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:19.285Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-084",
+      "term": "przypuszczać",
+      "translation": "предполагать, допускать",
+      "transcription": "[pʂɨ.puʂˈt͡ʂat͡ɕ]",
+      "example": "Przypuszczam, że masz rację.",
+      "tags": [
+        "глаголы",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:22.390Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-085",
+      "term": "wnikliwy",
+      "translation": "проницательный, глубокий, тщательный",
+      "transcription": "[vɲiˈkli.vɨ]",
+      "example": "To była bardzo wnikliwa analiza.",
+      "tags": [
+        "прилагательные",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:26.289Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-086",
+      "term": "niejednoznaczny",
+      "translation": "неоднозначный",
+      "transcription": "[ɲɛ.jɛd.nɔˈzna.t͡ʂnɨ]",
+      "example": "Jego odpowiedź była niejednoznaczna.",
+      "tags": [
+        "прилагательные",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:26.423Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-087",
+      "term": "wiarygodność",
+      "translation": "достоверность, надёжность, правдоподобие",
+      "transcription": "[vʲa.rɔˈɡɔd.nɔɕt͡ɕ]",
+      "example": "Musimy sprawdzić wiarygodność tych informacji.",
+      "tags": [
+        "общение",
+        "информация"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:08:12.539Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-088",
+      "term": "przeświadczenie",
+      "translation": "убеждение, уверенность",
+      "transcription": "[pʂɛ.ɕ.fjaˈt͡ʂɛ.ɲɛ]",
+      "example": "Mam głębokie przeświadczenie, że to się uda.",
+      "tags": [
+        "мышление",
+        "эмоции"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:08:47.557Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-089",
+      "term": "wyczerpujący",
+      "translation": "изнурительный; исчерпывающий",
+      "transcription": "[vɨ.t͡ʂɛ.ruˈjɔn.t͡sɨ]",
+      "example": "To był bardzo wyczerpujący dzień.",
+      "tags": [
+        "прилагательные",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:35.956Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-090",
+      "term": "przeciwdziałać",
+      "translation": "противодействовать, предотвращать",
+      "transcription": "[pʂɛ.t͡ɕˈd͡ʑa.wat͡ɕ]",
+      "example": "Musimy przeciwdziałać temu problemowi.",
+      "tags": [
+        "глаголы",
+        "действия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:43.939Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-091",
+      "term": "nieuchronny",
+      "translation": "неизбежный",
+      "transcription": "[ɲɛ.uˈxrɔn.nɨ]",
+      "example": "Zmiany są nieuchronne.",
+      "tags": [
+        "прилагательные",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T19:07:16.276Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-092",
+      "term": "rozbieżność",
+      "translation": "расхождение, несоответствие",
+      "transcription": "[rɔzˈbjɛʐ.nɔɕt͡ɕ]",
+      "example": "Między nimi istnieje duża rozbieżność zdań.",
+      "tags": [
+        "общение",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:47.058Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-093",
+      "term": "przewidywać",
+      "translation": "предвидеть, прогнозировать",
+      "transcription": "[pʂɛˈvɨ.dɨ.vat͡ɕ]",
+      "example": "Trudno przewidywać przyszłość.",
+      "tags": [
+        "глаголы",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:16:51.790Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-094",
+      "term": "przedsiębiorczość",
+      "translation": "предпринимательство",
+      "transcription": "[pʂɛd.ɕɛm.bʲɛrˈt͡ʂɔɕt͡ɕ]",
+      "example": "Przedsiębiorczość wymaga odwagi i cierpliwości.",
+      "tags": [
+        "бизнес",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:52:54.364Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-095",
+      "term": "niedopatrzenie",
+      "translation": "недосмотр, упущение",
+      "transcription": "[ɲɛ.dɔ.paˈtʂɛ.ɲɛ]",
+      "example": "To było zwykłe niedopatrzenie.",
+      "tags": [
+        "работа",
+        "ошибки"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:20.690Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 0,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-096",
+      "term": "zobowiązanie",
+      "translation": "обязательство",
+      "transcription": "[zɔ.bɔ.vʲɔnˈza.ɲɛ]",
+      "example": "Mam wobec ciebie pewne zobowiązanie.",
+      "tags": [
+        "документы",
+        "ответственность"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:52:47.996Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-097",
+      "term": "rozporządzenie",
+      "translation": "постановление, распоряжение",
+      "transcription": "[rɔz.pɔˈʐɔn.d͡zɛ.ɲɛ]",
+      "example": "Nowe rozporządzenie weszło w życie.",
+      "tags": [
+        "право",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T17:57:11.077Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-098",
+      "term": "przysługiwać",
+      "translation": "полагаться, причитаться (по праву)",
+      "transcription": "[pʂɨs.wuˈɡʲi.vat͡ɕ]",
+      "example": "Przysługuje ci prawo do odwołania.",
+      "tags": [
+        "право",
+        "глаголы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:52:30.991Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-099",
+      "term": "uchylenie",
+      "translation": "отмена, аннулирование",
+      "transcription": "[u.xɨˈlɛ.ɲɛ]",
+      "example": "Wnioskował o uchylenie decyzji.",
+      "tags": [
+        "право",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:03:57.858Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-100",
+      "term": "rozpatrzyć",
+      "translation": "рассмотреть (заявление, дело)",
+      "transcription": "[rɔzˈpa.tʂɨt͡ɕ]",
+      "example": "Urząd musi rozpatrzyć mój wniosek.",
+      "tags": [
+        "право",
+        "глаголы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:00.155Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-101",
+      "term": "nadrzędny",
+      "translation": "главенствующий, вышестоящий",
+      "transcription": "[naˈdʐɛn.dnɨ]",
+      "example": "Bezpieczeństwo jest naszym nadrzędnym celem.",
+      "tags": [
+        "прилагательные",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T18:03:50.795Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-102",
+      "term": "niezwłocznie",
+      "translation": "незамедлительно, безотлагательно",
+      "transcription": "[ɲɛzˈvwɔt͡ʂ.ɲɛ]",
+      "example": "Proszę niezwłocznie przesłać dokumenty.",
+      "tags": [
+        "наречия",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:18:55.388Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-103",
+      "term": "przesłanka",
+      "translation": "предпосылка, основание",
+      "transcription": "[pʂɛˈswɔn.ka]",
+      "example": "Nie ma żadnych przesłanek do zmiany decyzji.",
+      "tags": [
+        "право",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:04.451Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-104",
+      "term": "wyjątek",
+      "translation": "исключение",
+      "transcription": "[ˈvɨ.jɔn.tɛk]",
+      "example": "Każda zasada ma jakiś wyjątek.",
+      "tags": [
+        "общение",
+        "право"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:09.418Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-105",
+      "term": "przywilej",
+      "translation": "привилегия",
+      "transcription": "[pʂɨˈvʲilɛj]",
+      "example": "Możliwość pracy zdalnej to duży przywilej.",
+      "tags": [
+        "общество",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-22T18:03:42.757Z",
+      "nextReview": "2026-12-23T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-106",
+      "term": "wyzwanie",
+      "translation": "вызов, сложная задача",
+      "transcription": "[vɨˈzva.ɲɛ]",
+      "example": "Nauka nowego języka to duże wyzwanie.",
+      "tags": [
+        "развитие",
+        "обучение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:04:03.296Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-107",
+      "term": "wytrwałość",
+      "translation": "настойчивость, упорство",
+      "transcription": "[vɨˈtrva.wɔɕt͡ɕ]",
+      "example": "Sukces wymaga wytrwałości.",
+      "tags": [
+        "характер",
+        "развитие"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:13.336Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-108",
+      "term": "lekceważyć",
+      "translation": "пренебрегать, недооценивать",
+      "transcription": "[lɛkˈt͡sɛ.va.ʐɨt͡ɕ]",
+      "example": "Nie należy lekceważyć tego problemu.",
+      "tags": [
+        "глаголы",
+        "отношения"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:16.555Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-109",
+      "term": "zbagatelizować",
+      "translation": "преуменьшить значение, отмахнуться",
+      "transcription": "[zba.ɡa.tɛ.liˈzɔ.vat͡ɕ]",
+      "example": "Nie można zbagatelizować tego ostrzeżenia.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T14:42:59.639Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-110",
+      "term": "nieustannie",
+      "translation": "непрерывно, постоянно",
+      "transcription": "[ɲɛ.uˈstan.ɲɛ]",
+      "example": "Nieustannie pracujemy nad poprawą jakości.",
+      "tags": [
+        "наречия",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:38:37.186Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-111",
+      "term": "przedawnienie",
+      "translation": "истечение срока давности",
+      "transcription": "[pʂɛ.daˈvɲɛ.ɲɛ]",
+      "example": "Sprawa uległa przedawnieniu.",
+      "tags": [
+        "право",
+        "документы"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:36.755Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.1,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 2
+    },
+    {
+      "id": "pl-112",
+      "term": "zaniechanie",
+      "translation": "бездействие, отказ от действий",
+      "transcription": "[za.ɲɛˈxa.ɲɛ]",
+      "example": "Zaniechanie działań może mieć poważne skutki.",
+      "tags": [
+        "право",
+        "действия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T14:43:00.962Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-113",
+      "term": "nadużycie",
+      "translation": "злоупотребление",
+      "transcription": "[na.duˈʐɨ.t͡ɕɛ]",
+      "example": "To jest nadużycie prawa.",
+      "tags": [
+        "право",
+        "общество"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:19:00.005Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.1,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 2
+    },
+    {
+      "id": "pl-114",
+      "term": "zawiły",
+      "translation": "запутанный, сложный для понимания",
+      "transcription": "[zaˈvi.wɨ]",
+      "example": "Ten przepis prawny jest bardzo zawiły.",
+      "tags": [
+        "прилагательные",
+        "право"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:44.171Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-115",
+      "term": "niezweryfikowany",
+      "translation": "непроверенный",
+      "transcription": "[ɲɛ.zvɛ.rɨ.fi.kɔˈva.nɨ]",
+      "example": "To są jeszcze niezweryfikowane informacje.",
+      "tags": [
+        "прилагательные",
+        "информация"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T14:43:02.761Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-116",
+      "term": "ustosunkować się",
+      "translation": "высказать своё отношение, отреагировать",
+      "transcription": "[u.stɔ.sunˈkɔ.vat͡ɕ ɕɛ]",
+      "example": "Proszę ustosunkować się do otrzymanej wiadomości.",
+      "tags": [
+        "глаголы",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T14:43:04.646Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-117",
+      "term": "rozstrzygnięcie",
+      "translation": "решение, окончательное разрешение вопроса",
+      "transcription": "[rɔz.strʂɨɡˈɲɛ.ɲɛ]",
+      "example": "Czekamy na ostateczne rozstrzygnięcie sprawy.",
+      "tags": [
+        "право",
+        "решения"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:21:14.852Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-118",
+      "term": "nieodwracalny",
+      "translation": "необратимый",
+      "transcription": "[ɲɛ.ɔd.vraˈt͡sal.nɨ]",
+      "example": "Ta decyzja może mieć nieodwracalne skutki.",
+      "tags": [
+        "прилагательные",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:56.307Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-119",
+      "term": "przeoczyć",
+      "translation": "просмотреть, упустить из виду",
+      "transcription": "[pʂɛˈɔ.t͡ʂɨt͡ɕ]",
+      "example": "Nie chciałem przeoczyć żadnego szczegółu.",
+      "tags": [
+        "глаголы",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:08:20.490Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.4,
+      "repetitions": 0,
+      "correctCount": 1,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-120",
+      "term": "bezpodstawny",
+      "translation": "необоснованный, беспочвенный",
+      "transcription": "[bɛs.pɔdˈstav.nɨ]",
+      "example": "To są bezpodstawne oskarżenia.",
+      "tags": [
+        "прилагательные",
+        "право"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:10.598Z",
+      "nextReview": "2026-12-29T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-121",
+      "term": "przyznać",
+      "translation": "признать, согласиться",
+      "transcription": "[pʂɨzˈnat͡ɕ]",
+      "example": "Muszę przyznać, że masz rację.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:29:08.752Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-122",
+      "term": "podważać",
+      "translation": "ставить под сомнение, оспаривать",
+      "transcription": "[pɔdˈva.ʐat͡ɕ]",
+      "example": "Nie chcę podważać twojej decyzji.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:29:20.183Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-123",
+      "term": "zagadnienie",
+      "translation": "вопрос, проблема, предмет рассмотрения",
+      "transcription": "[za.ɡadˈɲɛ.ɲɛ]",
+      "example": "To zagadnienie wymaga dokładniejszej analizy.",
+      "tags": [
+        "абстрактные понятия",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:29:31.583Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-124",
+      "term": "przemyśleć",
+      "translation": "обдумать, тщательно обдумать",
+      "transcription": "[pʂɛˈmɨɕ.lɛt͡ɕ]",
+      "example": "Muszę jeszcze raz przemyśleć tę propozycję.",
+      "tags": [
+        "глаголы",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:50.789Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-125",
+      "term": "niewątpliwie",
+      "translation": "несомненно, бесспорно",
+      "transcription": "[ɲɛ.vɔntˈpli.vʲɛ]",
+      "example": "To niewątpliwie najlepsze rozwiązanie.",
+      "tags": [
+        "наречия",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:31.952Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-126",
+      "term": "sprzeczność",
+      "translation": "противоречие",
+      "transcription": "[ˈsprʂɛt͡ʂ.nɔɕt͡ɕ]",
+      "example": "W twojej wypowiedzi jest pewna sprzeczność.",
+      "tags": [
+        "общение",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:29:39.082Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-127",
+      "term": "zachodzić",
+      "translation": "происходить, иметь место",
+      "transcription": "[zaˈxɔ.d͡ʑit͡ɕ]",
+      "example": "W tym przypadku zachodzi konieczność zmiany umowy.",
+      "tags": [
+        "глаголы",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:30:08.400Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-128",
+      "term": "przeważnie",
+      "translation": "преимущественно, большей частью",
+      "transcription": "[pʂɛˈvaʐ.ɲɛ]",
+      "example": "Przeważnie pracuję zdalnie.",
+      "tags": [
+        "наречия",
+        "повседневная жизнь"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:04:20.745Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-129",
+      "term": "znikomy",
+      "translation": "незначительный, ничтожный",
+      "transcription": "[zɲiˈkɔ.mɨ]",
+      "example": "Ryzyko wystąpienia błędu jest znikome.",
+      "tags": [
+        "прилагательные",
+        "оценка"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:59.221Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-130",
+      "term": "przypisywać",
+      "translation": "приписывать, относить к чему-либо",
+      "transcription": "[pʂɨˈpi.sɨ.vat͡ɕ]",
+      "example": "Nie należy przypisywać mu złych intencji.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:30:40.667Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-131",
+      "term": "niezależnie",
+      "translation": "независимо",
+      "transcription": "[ɲɛ.zaˈlɛʐ.ɲɛ]",
+      "example": "Każdy może podjąć decyzję niezależnie od innych.",
+      "tags": [
+        "наречия",
+        "общение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:17:36.540Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-132",
+      "term": "zobrazować",
+      "translation": "наглядно показать, проиллюстрировать",
+      "transcription": "[zɔ.brɔˈza.vat͡ɕ]",
+      "example": "Pozwól, że zobrazuję to na przykładzie.",
+      "tags": [
+        "глаголы",
+        "обучение"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:53:01.781Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-133",
+      "term": "wątpliwość",
+      "translation": "сомнение",
+      "transcription": "[vɔntˈpli.vɔɕt͡ɕ]",
+      "example": "Mam poważne wątpliwości co do tej decyzji.",
+      "tags": [
+        "эмоции",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:39.787Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-134",
+      "term": "dopuszczalny",
+      "translation": "допустимый",
+      "transcription": "[dɔ.puʂˈt͡ʂal.nɨ]",
+      "example": "Takie zachowanie nie jest dopuszczalne.",
+      "tags": [
+        "прилагательные",
+        "право"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:19:07.189Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-135",
+      "term": "wykazać",
+      "translation": "доказать, продемонстрировать",
+      "transcription": "[vɨˈka.zat͡ɕ]",
+      "example": "Musisz wykazać, że masz odpowiednie doświadczenie.",
+      "tags": [
+        "глаголы",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:31:03.582Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-136",
+      "term": "przekształcenie",
+      "translation": "преобразование, трансформация",
+      "transcription": "[pʂɛkʂ.tawˈt͡ʂɛ.ɲɛ]",
+      "example": "Firma przechodzi poważne przekształcenie.",
+      "tags": [
+        "работа",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:32:19.615Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-137",
+      "term": "niekorzystny",
+      "translation": "неблагоприятный, невыгодный",
+      "transcription": "[ɲɛ.kɔˈʐɨst.nɨ]",
+      "example": "Warunki umowy są dla mnie niekorzystne.",
+      "tags": [
+        "прилагательные",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T09:53:35.744Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-138",
+      "term": "wykluczać",
+      "translation": "исключать, отвергать возможность",
+      "transcription": "[vɨˈklu.t͡ʂat͡ɕ]",
+      "example": "Nie możemy wykluczać takiej możliwości.",
+      "tags": [
+        "глаголы",
+        "мышление"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:27:17.236Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-139",
+      "term": "rzetelny",
+      "translation": "добросовестный, достоверный, надёжный",
+      "transcription": "[ʐɛˈtɛl.nɨ]",
+      "example": "Potrzebujemy rzetelnych informacji.",
+      "tags": [
+        "прилагательные",
+        "работа"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:48.022Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-140",
+      "term": "niezwłoczny",
+      "translation": "безотлагательный, незамедлительный",
+      "transcription": "[ɲɛzˈvwɔt͡ʂ.nɨ]",
+      "example": "Wymagana jest niezwłoczna reakcja.",
+      "tags": [
+        "прилагательные",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-22T14:00:00.000Z",
+      "lastReviewed": "2026-12-23T15:32:37.565Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-141",
+      "term": "przesądzić",
+      "translation": "предрешить, решить окончательно",
+      "transcription": "[pʂɛˈsɔn.d͡ʑit͡ɕ]",
+      "example": "Ten fakt może przesądzić o wyniku sprawy.",
+      "tags": [
+        "глаголы",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T15:32:50.699Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-142",
+      "term": "uzasadnienie",
+      "translation": "обоснование, мотивировка",
+      "transcription": "[u.za.sadˈɲɛ.ɲɛ]",
+      "example": "Decyzja musi zawierać pisemne uzasadnienie.",
+      "tags": [
+        "документы",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T15:33:36.481Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-143",
+      "term": "nadzór",
+      "translation": "надзор, контроль",
+      "transcription": "[ˈna.dzur]",
+      "example": "Praca odbywa się pod stałym nadzorem.",
+      "tags": [
+        "работа",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T15:33:48.600Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-144",
+      "term": "wymóg",
+      "translation": "требование, условие",
+      "transcription": "[ˈvɨ.muk]",
+      "example": "Spełnienie tego wymogu jest konieczne.",
+      "tags": [
+        "документы",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T15:34:14.516Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-145",
+      "term": "powołanie",
+      "translation": "призвание; назначение (на должность)",
+      "transcription": "[pɔ.vɔˈwa.ɲɛ]",
+      "example": "On wykonuje swoją pracę z prawdziwego powołania.",
+      "tags": [
+        "работа",
+        "общество"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-146",
+      "term": "rozważny",
+      "translation": "рассудительный, осмотрительный",
+      "transcription": "[rɔzˈvaʐ.nɨ]",
+      "example": "Podjął bardzo rozważną decyzję.",
+      "tags": [
+        "прилагательные",
+        "характер"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-147",
+      "term": "wzajemny",
+      "translation": "взаимный, обоюдный",
+      "transcription": "[vzaˈjɛm.nɨ]",
+      "example": "Wzajemne zaufanie jest bardzo ważne.",
+      "tags": [
+        "прилагательные",
+        "отношения"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-148",
+      "term": "zbieżność",
+      "translation": "совпадение, сходство",
+      "transcription": "[ˈzbʲɛʐ.nɔɕt͡ɕ]",
+      "example": "To nie jest zwykła zbieżność okoliczności.",
+      "tags": [
+        "абстрактные понятия",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-149",
+      "term": "przestrzegać",
+      "translation": "соблюдать (правила); предостерегать",
+      "transcription": "[pʂɛˈstʂɛ.ɡat͡ɕ]",
+      "example": "Należy bezwzględnie przestrzegać przepisów.",
+      "tags": [
+        "глаголы",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-150",
+      "term": "zaniepokoić",
+      "translation": "обеспокоить, встревожить",
+      "transcription": "[za.ɲɛ.pɔˈkɔ.it͡ɕ]",
+      "example": "Ta wiadomość bardzo mnie zaniepokoiła.",
+      "tags": [
+        "глаголы",
+        "эмоции"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-151",
+      "term": "porozumienie",
+      "translation": "соглашение, взаимопонимание",
+      "transcription": "[pɔ.rɔ.zuˈmʲɛ.ɲɛ]",
+      "example": "Obie strony osiągnęły porozumienie.",
+      "tags": [
+        "общение",
+        "документы"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:27.781Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-152",
+      "term": "współpraca",
+      "translation": "сотрудничество",
+      "transcription": "[fspuwˈpra.t͡sa]",
+      "example": "Dziękuję za dotychczasową współpracę.",
+      "tags": [
+        "работа",
+        "бизнес"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:31.589Z",
+      "nextReview": "2026-12-30T07:00:00.000Z",
+      "interval": 6,
+      "easeFactor": 2.7,
+      "repetitions": 2,
+      "correctCount": 2,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-153",
+      "term": "powstrzymać się",
+      "translation": "воздержаться, удержаться",
+      "transcription": "[pɔfˈstʂɨ.mat͡ɕ ɕɛ]",
+      "example": "Musiałem powstrzymać się od komentarza.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:42.158Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-154",
+      "term": "odzwierciedlać",
+      "translation": "отражать, отображать",
+      "transcription": "[ɔd.zvʲɛrˈt͡ɕɛd.lat͡ɕ]",
+      "example": "Ten raport dobrze odzwierciedla sytuację.",
+      "tags": [
+        "глаголы",
+        "анализ"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-155",
+      "term": "niepodważalny",
+      "translation": "неоспоримый, бесспорный",
+      "transcription": "[ɲɛ.pɔd.vaˈʐal.nɨ]",
+      "example": "Mamy na to niepodważalne dowody.",
+      "tags": [
+        "прилагательные",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-156",
+      "term": "przesłuchanie",
+      "translation": "допрос; прослушивание",
+      "transcription": "[pʂɛ.swuˈxa.ɲɛ]",
+      "example": "Przesłuchanie odbędzie się jutro rano.",
+      "tags": [
+        "право",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-157",
+      "term": "przewidywalny",
+      "translation": "предсказуемый",
+      "transcription": "[pʂɛ.vi.dɨˈval.nɨ]",
+      "example": "Wynik tego meczu był przewidywalny.",
+      "tags": [
+        "прилагательные",
+        "мышление"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-158",
+      "term": "wyczerpać",
+      "translation": "исчерпать, израсходовать",
+      "transcription": "[vɨˈt͡ʂɛr.pat͡ɕ]",
+      "example": "Ten temat został już całkowicie wyczerpany.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-159",
+      "term": "zrzec się",
+      "translation": "отказаться (от права, претензий)",
+      "transcription": "[ʐɛt͡s ɕɛ]",
+      "example": "Nie zamierzam zrzec się swoich praw.",
+      "tags": [
+        "глаголы",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": "2026-12-23T10:27:11.988Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-160",
+      "term": "niezgodny",
+      "translation": "несоответствующий, несовместимый",
+      "transcription": "[ɲɛzˈɡɔd.nɨ]",
+      "example": "To działanie jest niezgodne z prawem.",
+      "tags": [
+        "прилагательные",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:23:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-161",
+      "term": "nieunikniony",
+      "translation": "неотвратимый, неизбежный",
+      "transcription": "[ɲɛ.u.ɲikˈɲɔ.nɨ]",
+      "example": "Ten kryzys wydawał się nieunikniony.",
+      "tags": [
+        "прилагательные",
+        "абстрактные понятия"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:01.974Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-162",
+      "term": "przekonanie",
+      "translation": "убеждение, уверенность",
+      "transcription": "[pʂɛ.kɔˈna.ɲɛ]",
+      "example": "Mam głębokie przekonanie, że postępuję słusznie.",
+      "tags": [
+        "мышление",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-163",
+      "term": "wykroczenie",
+      "translation": "проступок, правонарушение",
+      "transcription": "[vɨ.krɔˈt͡ʂɛ.ɲɛ]",
+      "example": "Za to wykroczenie grozi mandat.",
+      "tags": [
+        "право",
+        "общество"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-23T15:38:47.698Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-164",
+      "term": "przedsięwziąć",
+      "translation": "предпринять",
+      "transcription": "[pʂɛt͡ɕɛɲˈʑɔɲt͡ɕ]",
+      "example": "Musimy przedsięwziąć odpowiednie kroki.",
+      "tags": [
+        "глаголы",
+        "действия"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-165",
+      "term": "uwzględnić",
+      "translation": "учесть, принять во внимание",
+      "transcription": "[u.vzɡlɛnˈd͡ʑit͡ɕ]",
+      "example": "Należy uwzględnić wszystkie okoliczności.",
+      "tags": [
+        "глаголы",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-166",
+      "term": "pominąć",
+      "translation": "упустить, обойти вниманием, пропустить",
+      "transcription": "[pɔˈmi.nɔɲt͡ɕ]",
+      "example": "Nie możemy pominąć tak ważnego faktu.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-167",
+      "term": "przytłaczający",
+      "translation": "подавляющий, ошеломляющий",
+      "transcription": "[pʂɨ.twaˈt͡ʂa.jɔn.t͡sɨ]",
+      "example": "Dowody są przytłaczające.",
+      "tags": [
+        "прилагательные",
+        "эмоции"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-168",
+      "term": "niezwykle",
+      "translation": "чрезвычайно, необычайно",
+      "transcription": "[ɲɛzˈvɨ.klɛ]",
+      "example": "To niezwykle istotna kwestia.",
+      "tags": [
+        "наречия",
+        "оценка"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-169",
+      "term": "rzeczywistość",
+      "translation": "реальность, действительность",
+      "transcription": "[ʐɛ.t͡ʂɨˈvis.tɔɕt͡ɕ]",
+      "example": "Rzeczywistość okazała się inna niż oczekiwano.",
+      "tags": [
+        "абстрактные понятия",
+        "философия"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-170",
+      "term": "przeszkoda",
+      "translation": "препятствие, помеха",
+      "transcription": "[pʂɛʂˈkɔ.da]",
+      "example": "Pokonaliśmy wszystkie przeszkody.",
+      "tags": [
+        "общение",
+        "развитие"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-171",
+      "term": "zadowolenie",
+      "translation": "удовольствие, удовлетворение",
+      "transcription": "[za.dɔ.vɔˈlɛ.ɲɛ]",
+      "example": "Wykonuję tę pracę z dużym zadowoleniem.",
+      "tags": [
+        "эмоции",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-172",
+      "term": "niepewność",
+      "translation": "неуверенность, неопределённость",
+      "transcription": "[ɲɛˈpɛv.nɔɕt͡ɕ]",
+      "example": "Życie w ciągłej niepewności jest trudne.",
+      "tags": [
+        "эмоции",
+        "психология"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-173",
+      "term": "wytrzymałość",
+      "translation": "выносливость, прочность",
+      "transcription": "[vɨ.tʂɨˈma.wɔɕt͡ɕ]",
+      "example": "Ten materiał charakteryzuje się dużą wytrzymałością.",
+      "tags": [
+        "характер",
+        "техника"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-174",
+      "term": "skuteczność",
+      "translation": "эффективность, действенность",
+      "transcription": "[skuˈtɛt͡ʂ.nɔɕt͡ɕ]",
+      "example": "Musimy zwiększyć skuteczność naszych działań.",
+      "tags": [
+        "работа",
+        "бизнес"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-175",
+      "term": "rozwiązanie",
+      "translation": "решение (проблемы, задачи)",
+      "transcription": "[rɔz.vjɔnˈza.ɲɛ]",
+      "example": "Znaleźliśmy najlepsze rozwiązanie tego problemu.",
+      "tags": [
+        "решения",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-176",
+      "term": "wyobraźnia",
+      "translation": "воображение",
+      "transcription": "[vɨ.ɔˈbraʑ.ɲa]",
+      "example": "Dzieci mają bardzo bogatą wyobraźnię.",
+      "tags": [
+        "мышление",
+        "характер"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-177",
+      "term": "niezadowolenie",
+      "translation": "недовольство",
+      "transcription": "[ɲɛ.za.dɔ.vɔˈlɛ.ɲɛ]",
+      "example": "Pracownicy wyrazili swoje niezadowolenie.",
+      "tags": [
+        "эмоции",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-23T10:26:52.319Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-178",
+      "term": "zaufanie",
+      "translation": "доверие",
+      "transcription": "[za.uˈfa.ɲɛ]",
+      "example": "Trudno jest odbudować utracone zaufanie.",
+      "tags": [
+        "отношения",
+        "эмоции"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-179",
+      "term": "poświęcenie",
+      "translation": "посвящение; самопожертвование",
+      "transcription": "[pɔ.ɕfʲɛnˈt͡sɛ.ɲɛ]",
+      "example": "Ta praca wymaga dużego poświęcenia.",
+      "tags": [
+        "характер",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-180",
+      "term": "niedociągnięcie",
+      "translation": "недостаток, недочёт, упущение",
+      "transcription": "[ɲɛ.dɔ.t͡ɕɔŋˈɲɛ.ɲɛ]",
+      "example": "W raporcie znaleziono drobne niedociągnięcia.",
+      "tags": [
+        "работа",
+        "ошибки"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-181",
+      "term": "uprzejmość",
+      "translation": "вежливость, любезность",
+      "transcription": "[uˈpʂɛj.mɔɕt͡ɕ]",
+      "example": "Dziękuję za pana uprzejmość i pomoc.",
+      "tags": [
+        "вежливость",
+        "характер"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-23T15:38:59.065Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.3,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 1
+    },
+    {
+      "id": "pl-182",
+      "term": "bezpieczeństwo",
+      "translation": "безопасность",
+      "transcription": "[bɛs.pʲɛˈt͡ʂɛɲ.stfɔ]",
+      "example": "Bezpieczeństwo na drodze jest najważniejsze.",
+      "tags": [
+        "общество",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-24T10:54:09.057Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-183",
+      "term": "zainteresowanie",
+      "translation": "интерес, заинтересованность",
+      "transcription": "[za.in.tɛ.rɛ.sɔˈva.ɲɛ]",
+      "example": "Projekt wzbudził duże zainteresowanie.",
+      "tags": [
+        "общение",
+        "эмоции"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-184",
+      "term": "nieporozumienie",
+      "translation": "недоразумение",
+      "transcription": "[ɲɛ.pɔ.rɔ.zuˈmʲɛ.ɲɛ]",
+      "example": "Doszło do drobnego nieporozumienia.",
+      "tags": [
+        "общение",
+        "ошибки"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-185",
+      "term": "przekroczyć",
+      "translation": "пересечь, превысить",
+      "transcription": "[pʂɛˈkrɔ.t͡ʂɨt͡ɕ]",
+      "example": "Koszty nie mogą przekroczyć budżetu.",
+      "tags": [
+        "глаголы",
+        "финансы"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-186",
+      "term": "uzyskać",
+      "translation": "получить, добиться",
+      "transcription": "[uˈzɨs.kat͡ɕ]",
+      "example": "Chcesz uzyskać więcej informacji?",
+      "tags": [
+        "глаголы",
+        "официальный стиль"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-187",
+      "term": "zaproponować",
+      "translation": "предложить",
+      "transcription": "[za.prɔ.pɔˈnɔ.vat͡ɕ]",
+      "example": "Mogę zaproponować inne rozwiązanie.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-188",
+      "term": "zastosować",
+      "translation": "применить, использовать",
+      "transcription": "[za.stɔˈsɔ.vat͡ɕ]",
+      "example": "Musimy zastosować nowe metody pracy.",
+      "tags": [
+        "глаголы",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-189",
+      "term": "wykorzystać",
+      "translation": "использовать, воспользоваться",
+      "transcription": "[vɨ.kɔˈʐɨs.tat͡ɕ]",
+      "example": "Warto wykorzystać tę szansę.",
+      "tags": [
+        "глаголы",
+        "развитие"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-190",
+      "term": "porównać",
+      "translation": "сравнить",
+      "transcription": "[pɔˈruv.nat͡ɕ]",
+      "example": "Porównajmy obie oferty przed podjęciem decyzji.",
+      "tags": [
+        "глаголы",
+        "анализ"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-191",
+      "term": "udowodnić",
+      "translation": "доказать",
+      "transcription": "[u.dɔˈvɔd.ɲit͡ɕ]",
+      "example": "Musisz udowodnić swoją rację.",
+      "tags": [
+        "глаголы",
+        "право"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-23T15:39:32.764Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-192",
+      "term": "zapewnić",
+      "translation": "обеспечить; заверить",
+      "transcription": "[zaˈpɛv.ɲit͡ɕ]",
+      "example": "Chcemy zapewnić naszym klientom wysoką jakość.",
+      "tags": [
+        "глаголы",
+        "бизнес"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-24T10:53:55.981Z",
+      "nextReview": "2026-12-25T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-193",
+      "term": "zrezygnować",
+      "translation": "отказаться, уволиться",
+      "transcription": "[zrɛ.zɨɡˈnɔ.vat͡ɕ]",
+      "example": "Postanowił zrezygnować z tej pracy.",
+      "tags": [
+        "глаголы",
+        "решения"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-194",
+      "term": "uniknąć",
+      "translation": "избежать",
+      "transcription": "[uˈɲik.nɔɲt͡ɕ]",
+      "example": "Dzięki temu możemy uniknąć błędów.",
+      "tags": [
+        "глаголы",
+        "действия"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": "2026-12-23T10:27:19.885Z",
+      "nextReview": "2026-12-24T07:00:00.000Z",
+      "interval": 1,
+      "easeFactor": 2.6,
+      "repetitions": 1,
+      "correctCount": 1,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-195",
+      "term": "sprawdzić",
+      "translation": "проверить",
+      "transcription": "[ˈsprav.d͡ʑit͡ɕ]",
+      "example": "Proszę sprawdzić poprawność danych.",
+      "tags": [
+        "глаголы",
+        "работа"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-196",
+      "term": "podkreślić",
+      "translation": "подчеркнуть",
+      "transcription": "[pɔtˈkrɛɕ.lit͡ɕ]",
+      "example": "Chciałbym podkreślić wagę tego zagadnienia.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-197",
+      "term": "odmówić",
+      "translation": "отказать, отказаться",
+      "transcription": "[ɔdˈmu.vit͡ɕ]",
+      "example": "Niestety musiałem odmówić.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-198",
+      "term": "zgodzić się",
+      "translation": "согласиться",
+      "transcription": "[ˈzɡɔ.d͡ʑit͡ɕ ɕɛ]",
+      "example": "Nie mogę się z tobą zgodzić.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-199",
+      "term": "pojawić się",
+      "translation": "появиться",
+      "transcription": "[pɔˈja.vit͡ɕ ɕɛ]",
+      "example": "Pojawił się nowy problem do rozwiązania.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    },
+    {
+      "id": "pl-200",
+      "term": "dotyczyć",
+      "translation": "касаться, относиться к",
+      "transcription": "[dɔˈtɨ.t͡ʂɨt͡ɕ]",
+      "example": "To pytanie dotyczy nas wszystkich.",
+      "tags": [
+        "глаголы",
+        "общение"
+      ],
+      "createdAt": "2026-12-23T10:25:00.000Z",
+      "lastReviewed": null,
+      "nextReview": null,
+      "interval": 1,
+      "easeFactor": 2.5,
+      "repetitions": 0,
+      "correctCount": 0,
+      "incorrectCount": 0
+    }
+  ]
+}
